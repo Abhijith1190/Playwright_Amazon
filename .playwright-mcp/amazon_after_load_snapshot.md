@@ -1,0 +1,1547 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Shortcuts menu" [ref=e3]:
+      - heading "Skip to" [level=2] [ref=e4]
+      - list "Skip to" [ref=e5]:
+        - listitem [ref=e6]:
+          - link "main content" [ref=e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+      - separator [ref=e8]
+      - heading "Keyboard shortcuts" [level=2] [ref=e9]
+      - list "Keyboard shortcuts" [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Search, alt, forward slash" [ref=e12] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e13]:
+              - generic [ref=e14]: Search
+              - generic [ref=e15]:
+                - generic [ref=e16]: alt
+                - generic [ref=e17]: +
+                - generic [ref=e18]: /
+        - listitem [ref=e19]:
+          - link "Cart, shift, alt, c" [ref=e20] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e21]:
+              - generic [ref=e22]: Cart
+              - generic [ref=e23]:
+                - generic [ref=e24]: shift
+                - generic [ref=e25]: +
+                - generic [ref=e26]: alt
+                - generic [ref=e27]: +
+                - generic [ref=e28]: C
+        - listitem [ref=e29]:
+          - link "Home, shift, alt, h" [ref=e30] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e31]:
+              - generic [ref=e32]: Home
+              - generic [ref=e33]:
+                - generic [ref=e34]: shift
+                - generic [ref=e35]: +
+                - generic [ref=e36]: alt
+                - generic [ref=e37]: +
+                - generic [ref=e38]: H
+        - listitem [ref=e39]:
+          - link "Your orders, shift, alt, o" [ref=e40] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e41]:
+              - generic [ref=e42]: Orders
+              - generic [ref=e43]:
+                - generic [ref=e44]: shift
+                - generic [ref=e45]: +
+                - generic [ref=e46]: alt
+                - generic [ref=e47]: +
+                - generic [ref=e48]: O
+        - listitem [ref=e49]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]:
+              - generic [ref=e52]: Show/Hide shortcuts
+              - generic [ref=e53]:
+                - generic [ref=e54]: shift
+                - generic [ref=e55]: +
+                - generic [ref=e56]: alt
+                - generic [ref=e57]: +
+                - generic [ref=e58]: Z
+      - generic [ref=e64]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=e65]:
+      - navigation "Primary" [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - link "Amazon" [ref=e70] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]:
+                - generic [ref=e76]: Deliver to
+                - generic [ref=e77]: India
+          - search [ref=e80]:
+            - generic [ref=e83]:
+              - generic [ref=e85]: All
+              - combobox "Select the department you want to search in" [ref=e87] [cursor=pointer]:
+                - option "All Departments" [selected]
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books"
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=e90]
+            - generic "Go" [ref=e93] [cursor=pointer]:
+              - button "Go" [ref=e94]
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e98] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=e101]:
+                  - img "United States" [ref=e102]
+                  - generic [ref=e103]: EN
+              - button "Expand to Change Language or Country" [ref=e104] [cursor=pointer]
+            - generic [ref=e105]:
+              - link "Hello, sign in Account & Lists" [ref=e106] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=e108]: Hello, sign in
+                - generic [ref=e109]: Account & Lists
+              - button "Expand Account and Lists" [ref=e110] [cursor=pointer]
+            - link "Returns & Orders" [ref=e111] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=e112]: Returns
+              - generic [ref=e113]: "& Orders"
+            - link "0 items in cart" [ref=e114] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=e116]: "0"
+              - generic [ref=e119]: Cart
+        - alertdialog "International Shopping Transition Alert" [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e125]:
+              - text: We're showing you items that ship to
+              - strong [ref=e126]: India
+              - text: . To see items that ship to a different country, change your delivery address.
+            - generic [ref=e127]:
+              - generic [ref=e129] [cursor=pointer]:
+                - button "Submit" [ref=e130]
+                - generic [ref=e131]: Dismiss
+              - generic [ref=e133] [cursor=pointer]:
+                - button "Submit" [ref=e134]
+                - generic [ref=e135]: Change Address
+        - generic [ref=e136]:
+          - button "Open All Categories Menu" [ref=e138] [cursor=pointer]:
+            - generic [ref=e140]: All
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - link "Today's Deals" [ref=e147] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=e148]:
+              - link "Prime Video" [ref=e150] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=e151]:
+              - link "Registry" [ref=e153] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - listitem [ref=e154]:
+              - link "Gift Cards" [ref=e156] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=e157]:
+              - link "Customer Service" [ref=e159] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=e160]:
+              - link "Sell" [ref=e162] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=e163] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+    - main [ref=e167]:
+      - banner [ref=e169]:
+        - group "Featured content" [ref=e170]:
+          - generic [ref=e172]:
+            - button "Previous slide" [ref=e174] [cursor=pointer]:
+              - generic [ref=e176]: Previous slide
+            - group [ref=e178]:
+              - list [ref=e179]:
+                - listitem [ref=e180]:
+                  - link "Toys for little ones" [ref=e183] [cursor=pointer]:
+                    - /url: /s/?_encoding=UTF8&k=toys%20for%20little%20kids&crid=1OHUIL9BQQM31&sprefix=toys%20for%20little%20kids%2Caps%2C210&ref=nb_sb_noss_1&pd_rd_w=HgVBl&content-id=amzn1.sym.d440cf1b-f9d8-4c5c-ac51-b8f5d5b52d08&pf_rd_p=d440cf1b-f9d8-4c5c-ac51-b8f5d5b52d08&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=Eu1mc&pd_rd_r=ac6aed33-d186-4cfa-95bb-2cbecab5d080&ref_=pd_hp_d_hero_unk
+                    - img "Toys for little ones" [ref=e185]
+            - button "Next slide" [ref=e187] [cursor=pointer]:
+              - generic [ref=e189]: Next slide
+      - generic [ref=e190]:
+        - generic [ref=e192]:
+          - text: You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.
+          - link "Click here to go to amazon.in" [ref=e193] [cursor=pointer]:
+            - /url: https://www.amazon.com/r/?_encoding=UTF8&aid=Jb1bh6HBRX-p7CkTgHfWPg&dest=https%3A%2F%2Fwww.amazon.in%3Fref%3Daisgw_intl_stripe_in&pd_rd_w=aFEXh&content-id=amzn1.sym.5d022dd3-7374-4c36-972c-d2f317605745&pf_rd_p=5d022dd3-7374-4c36-972c-d2f317605745&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+        - generic [ref=e194]:
+          - generic [ref=e196]:
+            - heading "Shop for your home essentials" [level=2] [ref=e198]
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - link "Cleaning Tools" [ref=e202] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=cleaning%20tools&pd_rd_w=ynwyy&content-id=amzn1.sym.4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_p=4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Cleaning Tools" [ref=e204]
+                  - generic [ref=e206]: Cleaning Tools
+                - link "Home Storage" [ref=e208] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=home%20storage&pd_rd_w=ynwyy&content-id=amzn1.sym.4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_p=4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Home Storage" [ref=e210]
+                  - generic [ref=e212]: Home Storage
+              - generic [ref=e213]:
+                - link "Home Decor" [ref=e215] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=home%20decor&pd_rd_w=ynwyy&content-id=amzn1.sym.4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_p=4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Home Decor" [ref=e217]
+                  - generic [ref=e219]: Home Decor
+                - link "Bedding" [ref=e221] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=bedding&pd_rd_w=ynwyy&content-id=amzn1.sym.4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_p=4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Bedding" [ref=e223]
+                  - generic [ref=e225]: Bedding
+            - link "Shop for your home essentials - Discover more in Home" [ref=e227] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=home&pd_rd_w=ynwyy&content-id=amzn1.sym.4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_p=4da186f5-145b-4e27-9ae2-777c48d6d9cd&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+              - generic [ref=e228]:
+                - generic [ref=e229]: Discover more in Home
+                - generic [ref=e230]: Discover more in Home
+          - generic [ref=e232]:
+            - heading "Get your game on" [level=2] [ref=e234]
+            - link "Get your game on Shop gaming" [ref=e235] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=gaming&pd_rd_w=qQ8AT&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&pf_rd_p=edf433e2-b6d4-408e-986d-75239a5ced10&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+              - img "Get your game on" [ref=e238]
+              - generic [ref=e240]:
+                - generic [ref=e241]: Shop gaming
+                - generic [ref=e242]: Shop gaming
+          - generic [ref=e244]:
+            - heading "New home arrivals under $50" [level=2] [ref=e246]
+            - generic [ref=e247]:
+              - generic [ref=e248]:
+                - link "Kitchen & dining" [ref=e250] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=kitchen%20and%20dining&rh=p_36%3A-5000&s=date-desc-rank&pd_rd_w=QFhfg&content-id=amzn1.sym.679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_p=679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Kitchen & dining" [ref=e252]
+                  - generic [ref=e254]: Kitchen & Dining
+                - link "Home improvement" [ref=e256] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=home%20improvement&i=tools&rh=n%3A228013%2Cp_36%3A-5000&dc=&ds=v1%3AU%2F9vxcfd6LLqNGLcdfGjetkk3KJGd0ZuNoxWMV3LcAk&pd_rd_w=QFhfg&content-id=amzn1.sym.679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_p=679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Home improvement" [ref=e258]
+                  - generic [ref=e260]: Home Improvement
+              - generic [ref=e261]:
+                - link "Décor" [ref=e263] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=home%20decor&rh=p_36%3A-5000&s=date-desc-rank&pd_rd_w=QFhfg&content-id=amzn1.sym.679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_p=679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Décor" [ref=e265]
+                  - generic [ref=e267]: Décor
+                - link "Bedding & bath" [ref=e269] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=bedding%20and%20bath&rh=p_36%3A-5000&s=date-desc-rank&pd_rd_w=QFhfg&content-id=amzn1.sym.679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_p=679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+                  - img "Bedding & bath" [ref=e271]
+                  - generic [ref=e273]: Bedding & Bath
+            - link "New home arrivals under $50 - Shop the latest from Home" [ref=e275] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=home&i=garden&rh=n%3A1055398%2Cp_36%3A-5000&s=exact-aware-popularity-rank&dc=&pd_rd_w=QFhfg&content-id=amzn1.sym.679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_p=679a99a5-333c-46b8-a493-b812dbdccbc0&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=7Eohe&pd_rd_r=53689a3c-06c7-4044-bd83-85c187482c03&ref_=pd_hp_d_atf_unk
+              - generic [ref=e276]:
+                - generic [ref=e277]: Shop the latest from Home
+                - generic [ref=e278]: Shop the latest from Home
+        - generic [ref=e280]:
+          - generic [ref=e283]:
+            - heading "Best Sellers in Home & Kitchen" [level=2] [ref=e285]
+            - list [ref=e288]:
+              - listitem [ref=e289]:
+                - link "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Bed Sheets Set - Hotel Luxury Bedding for Women, Men, Kids,..." [ref=e291] [cursor=pointer]:
+                  - /url: /Queen-Size-Piece-Sheet-Set/dp/B06WWRCZXX/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Bed Sheets Set - Hotel Luxury Bedding for Women, Men, Kids,..." [ref=e292]
+              - listitem [ref=e293]:
+                - link "upsimples 11x14 Picture Frame, Display Pictures 8x10 with Mat or 11x14 Without Mat, Wall Hanging Photo Frame, Black, 1 Pack" [ref=e295] [cursor=pointer]:
+                  - /url: /upsimples-Picture-Display-Pictures-Without/dp/B0BQR2BQYZ/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "upsimples 11x14 Picture Frame, Display Pictures 8x10 with Mat or 11x14 Without Mat, Wall Hanging Photo Frame, Black, 1 Pack" [ref=e296]
+              - listitem [ref=e297]:
+                - link "Owala FreeSip Insulated Stainless Steel Water Bottle with Straw, BPA-Free Sports Water Bottle, Great for Travel, 24 Oz,..." [ref=e299] [cursor=pointer]:
+                  - /url: /Owala-Insulated-Stainless-Steel-Push-Button-24-Ounce/dp/B085DTZQNZ/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Owala FreeSip Insulated Stainless Steel Water Bottle with Straw, BPA-Free Sports Water Bottle, Great for Travel, 24 Oz,..." [ref=e300]
+              - listitem [ref=e301]:
+                - link "LEVOIT Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, Easy to Fill & Clean, 28dB Quiet Cool Mist Air..." [ref=e303] [cursor=pointer]:
+                  - /url: /LEVOIT-Humidifiers-Humidifier-Shut-off-BPA-Free/dp/B0C2C9NHZW/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "LEVOIT Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, Easy to Fill & Clean, 28dB Quiet Cool Mist Air..." [ref=e304]
+              - listitem [ref=e305]:
+                - link "Amazon Basics Slim, Velvet, Non-Slip Suit Clothes Hangers, Pack of 50, Black" [ref=e307] [cursor=pointer]:
+                  - /url: /Amazon-Basics-Non-Slip-Clothes-Hangers/dp/B00FXNAAW2/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Amazon Basics Slim, Velvet, Non-Slip Suit Clothes Hangers, Pack of 50, Black" [ref=e308]
+              - listitem [ref=e309]:
+                - link "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs, Rubber Backing Quick Dry, Machine Washable Bath..." [ref=e311] [cursor=pointer]:
+                  - /url: /OLANLY-Bathroom-Absorbent-Chenille-Non-Slip/dp/B0CFGYFCYL/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs, Rubber Backing Quick Dry, Machine Washable Bath..." [ref=e312]
+              - listitem [ref=e313]:
+                - link "Etekcity Food Kitchen Scale, Digital Grams and Ounces for Weight Loss, Baking, Cooking, Keto and Meal Prep, LCD Display,..." [ref=e315] [cursor=pointer]:
+                  - /url: /Etekcity-Multifunction-Stainless-Batteries-Included/dp/B0113UZJE2/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Etekcity Food Kitchen Scale, Digital Grams and Ounces for Weight Loss, Baking, Cooking, Keto and Meal Prep, LCD Display,..." [ref=e316]
+              - listitem [ref=e317]:
+                - link "Amazon Basics Ceramic Space Heater, Portable Indoor Heating Solution, With Overheat and Tip-Over Protection, Thermostat,..." [ref=e319] [cursor=pointer]:
+                  - /url: /Amazon-Basics-Protection-Thermostat-Non-Oscillating/dp/B07V6M3PDX/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Amazon Basics Ceramic Space Heater, Portable Indoor Heating Solution, With Overheat and Tip-Over Protection, Thermostat,..." [ref=e320]
+              - listitem [ref=e321]:
+                - link "Bedsure Satin Pillowcase, Similar to Silk Pillow Cases Queen Size Set of 2, Cooling Pillow Case Covers with Envelope..." [ref=e323] [cursor=pointer]:
+                  - /url: /Bedsure-Pillowcases-Similar-Sleeping-Envelope/dp/B0725WFLMB/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Bedsure Satin Pillowcase, Similar to Silk Pillow Cases Queen Size Set of 2, Cooling Pillow Case Covers with Envelope..." [ref=e324]
+              - listitem [ref=e325]:
+                - link "2 Pack Red Tinsel Backdrop, 3.28 FT x 7.05 FT Fringe Curtains, Red Foil Tinsel Party Streamer Backdrop Curtains for..." [ref=e327] [cursor=pointer]:
+                  - /url: /Backdrop-Curtains-Streamer-Decorations-Anniversaries/dp/B0DLMX1GP9/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "2 Pack Red Tinsel Backdrop, 3.28 FT x 7.05 FT Fringe Curtains, Red Foil Tinsel Party Streamer Backdrop Curtains for..." [ref=e328]
+              - listitem [ref=e329]:
+                - link "Zulay Kitchen Powerful Milk Frother Wand With 2 Duracell Batteries - Ultra Fast Handheld Drink Mixer - Electric Whisk..." [ref=e331] [cursor=pointer]:
+                  - /url: /Zulay-Original-Milk-Frother-Handheld/dp/B09D8T11YS/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Zulay Kitchen Powerful Milk Frother Wand With 2 Duracell Batteries - Ultra Fast Handheld Drink Mixer - Electric Whisk..." [ref=e332]
+              - listitem [ref=e333]:
+                - link "STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel..." [ref=e335] [cursor=pointer]:
+                  - /url: /Flowstate-3-Position-Compatible-Insulated-Stainless/dp/B0DR9MZ563/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel..." [ref=e336]
+              - listitem [ref=e337]:
+                - link "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA..." [ref=e339] [cursor=pointer]:
+                  - /url: /Owala-SmoothSip-Insulated-Stainless-Reusable/dp/B0DF472VMZ/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA..." [ref=e340]
+              - listitem [ref=e341]:
+                - link "0.5 Sec Instant Read Meat Thermometer Digital with ±0.5℉ Precision, Food Thermometer for Cooking Kitchen Gadgets, Oven..." [ref=e343] [cursor=pointer]:
+                  - /url: /Thermometer-Precision-Essentials-Accessories-Birthday/dp/B0F5X4FM3Q/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "0.5 Sec Instant Read Meat Thermometer Digital with ±0.5℉ Precision, Food Thermometer for Cooking Kitchen Gadgets, Oven..." [ref=e344]
+              - listitem [ref=e345]:
+                - link "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat and Remote, 2024 Upgraded, Digital Display,..." [ref=e347] [cursor=pointer]:
+                  - /url: /Dreo-Portable-Electric-Heaters-Thermostat/dp/B0C6FCKQML/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat and Remote, 2024 Upgraded, Digital Display,..." [ref=e348]
+              - listitem [ref=e349]:
+                - link "Cozy Essential 20 Pack Vacuum Storage Bags, Space Saver Bags (4 Jumbo/4 Large/4 Medium/4 Small/4 Roll) Compression for..." [ref=e351] [cursor=pointer]:
+                  - /url: /20-Compression-Comforters-Blankets-Included/dp/B0973DGD8P/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Cozy Essential 20 Pack Vacuum Storage Bags, Space Saver Bags (4 Jumbo/4 Large/4 Medium/4 Small/4 Roll) Compression for..." [ref=e352]
+              - listitem [ref=e353]:
+                - 'link "Amazon Basics 16x20x1 Air Filter 6 Pack, MERV 8 AC Furnace Filters (Actual Size: 15.75\" x 19.75\" x 0.75\")" [ref=e355] [cursor=pointer]':
+                  - /url: /AmazonBasics-Merv-Furnace-Air-Filter/dp/B088BZTYFP/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - 'img "Amazon Basics 16x20x1 Air Filter 6 Pack, MERV 8 AC Furnace Filters (Actual Size: 15.75\" x 19.75\" x 0.75\")" [ref=e356]'
+              - listitem [ref=e357]:
+                - link "LiBa Bathroom Shower Curtain Waterproof Plastic Shower Curtain Premium PEVA Non-Toxic with Rust Proof Grommets Clear 8G..." [ref=e359] [cursor=pointer]:
+                  - /url: /LiBa-Bathroom-Waterproof-Non-Toxic-Accessories/dp/B00LS9UD2M/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "LiBa Bathroom Shower Curtain Waterproof Plastic Shower Curtain Premium PEVA Non-Toxic with Rust Proof Grommets Clear 8G..." [ref=e360]
+              - listitem [ref=e361]:
+                - link "Dreo Humidifiers for Bedroom, 4L Top Fill for Large Room, 36H Runtime, 28 dB Quiet Supersized Cool Mist Air Humidifier..." [ref=e363] [cursor=pointer]:
+                  - /url: /Dreo-Humidifiers-Supersized-Humidifier-Nightlight/dp/B0CCY6VG8Z/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Dreo Humidifiers for Bedroom, 4L Top Fill for Large Room, 36H Runtime, 28 dB Quiet Supersized Cool Mist Air Humidifier..." [ref=e364]
+              - listitem [ref=e365]:
+                - link "BISSELL Little Green Mini Portable Carpet and Upholstery Deep Cleaner, Car/Auto Detailer, with HydroRinse Self-Cleaning..." [ref=e367] [cursor=pointer]:
+                  - /url: /BISSELL-Upholstery-HydroRinse-Self-Cleaning-4075/dp/B0DJMP6T3N/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "BISSELL Little Green Mini Portable Carpet and Upholstery Deep Cleaner, Car/Auto Detailer, with HydroRinse Self-Cleaning..." [ref=e368]
+              - listitem [ref=e369]:
+                - link "Vtopmart 25 PCS Clear Plastic Drawer Organizers Set, 4-Size Versatile Bathroom and Vanity Drawer Organizer Trays,..." [ref=e371] [cursor=pointer]:
+                  - /url: /Vtopmart-Organizers-Versatile-Organizer-Jewelries/dp/B08KXKVT4K/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "Vtopmart 25 PCS Clear Plastic Drawer Organizers Set, 4-Size Versatile Bathroom and Vanity Drawer Organizer Trays,..." [ref=e372]
+              - listitem [ref=e373]:
+                - link "YARRAMATE 16oz/470ml Glass Olive Oil Sprayer for Cooking with Stickers, 2 in 1 Oil Dispenser for Kitchen Gadgets, Food..." [ref=e375] [cursor=pointer]:
+                  - /url: /YARRAMATE-Dispenser-Sprayer-Cooking-Food-grade/dp/B0CP4XY9QC/?_encoding=UTF8&pd_rd_w=FX1nI&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_1055398
+                  - img "YARRAMATE 16oz/470ml Glass Olive Oil Sprayer for Cooking with Stickers, 2 in 1 Oil Dispenser for Kitchen Gadgets, Food..." [ref=e376]
+          - separator [ref=e377]
+          - generic [ref=e380]:
+            - heading "Best Sellers in Clothing, Shoes & Jewelry" [level=2] [ref=e382]
+            - list [ref=e385]:
+              - listitem [ref=e386]:
+                - link "ihuan Winter Waterproof Ski Gloves Men Women, Snow Warm Cycling Cold Weather, Driving Biking Running" [ref=e388] [cursor=pointer]:
+                  - /url: /ihuan-Winter-Gloves-Waterproof-Windproof/dp/B0BDLV5GFG/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "ihuan Winter Waterproof Ski Gloves Men Women, Snow Warm Cycling Cold Weather, Driving Biking Running" [ref=e389]
+              - listitem [ref=e390]:
+                - link "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack" [ref=e392] [cursor=pointer]:
+                  - /url: /Hanes-EcoSmart-Fleece-Sweatshirt-Stonewashed/dp/B072QRN7HR/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack" [ref=e393]
+              - listitem [ref=e394]:
+                - link "ANRABESS Women Long Sleeve Shirts Rib Knit Slim Fit Tops Basic Tee 2025 Fall Outfits Casual T-Shirt Underscrubs Layer..." [ref=e396] [cursor=pointer]:
+                  - /url: /ANRABESS-Crewneck-T-Shirt-Workout-Outfits/dp/B0CYZM5RSM/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "ANRABESS Women Long Sleeve Shirts Rib Knit Slim Fit Tops Basic Tee 2025 Fall Outfits Casual T-Shirt Underscrubs Layer..." [ref=e397]
+              - listitem [ref=e398]:
+                - link "G4Free EverGoing Yoga Pants Women Wide Leg Pants with Pockets High Waist Stretch Dress Casual Sweatpants Petite/Regular/Tall" [ref=e400] [cursor=pointer]:
+                  - /url: /G4Free-Pockets-Straight-Sweatpants-Business/dp/B0CG5P42QH/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "G4Free EverGoing Yoga Pants Women Wide Leg Pants with Pockets High Waist Stretch Dress Casual Sweatpants Petite/Regular/Tall" [ref=e401]
+              - listitem [ref=e402]:
+                - link "Hanes EcoSmart Hoodie, Midweight Fleece, Pullover Hooded Sweatshirt for Men" [ref=e404] [cursor=pointer]:
+                  - /url: /Hanes-Pullover-EcoSmart-Fleece-Hoodie/dp/B00JUM2VAQ/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Hanes EcoSmart Hoodie, Midweight Fleece, Pullover Hooded Sweatshirt for Men" [ref=e405]
+              - listitem [ref=e406]:
+                - link "Achiou Winter Gloves, Glove for Men Women, Upgraded Touch Screen Texting Warm Running with Thermal Soft Knit Lining" [ref=e408] [cursor=pointer]:
+                  - /url: /Achiou-Touchscreen-Gloves-Winter-Texting/dp/B077M5Q6FG/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Achiou Winter Gloves, Glove for Men Women, Upgraded Touch Screen Texting Warm Running with Thermal Soft Knit Lining" [ref=e409]
+              - listitem [ref=e410]:
+                - link "Trendy Queen Womens Spring Tops Oversized Long Sleeve T Shirts 2026 Basic Tee Fall Casual Workout Y2K Clothes" [ref=e412] [cursor=pointer]:
+                  - /url: /Trendy-Queen-Oversized-Crewneck-Workout/dp/B0DFPPCPGZ/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Trendy Queen Womens Spring Tops Oversized Long Sleeve T Shirts 2026 Basic Tee Fall Casual Workout Y2K Clothes" [ref=e413]
+              - listitem [ref=e414]:
+                - link "Carhartt Men's Knit Cuffed Beanie" [ref=e416] [cursor=pointer]:
+                  - /url: /Carhartt-Acrylic-Watch-Black-Size/dp/B002G9UDYG/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Carhartt Men's Knit Cuffed Beanie" [ref=e417]
+              - listitem [ref=e418]:
+                - link "Arctix Women's Essential Insulated Ski Bibs, Water Resistant Snow Pants for Skiing & Snowboarding" [ref=e420] [cursor=pointer]:
+                  - /url: /Arctix-Essential-Insulated-Overalls-Regular/dp/B004A6G3ME/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Arctix Women's Essential Insulated Ski Bibs, Water Resistant Snow Pants for Skiing & Snowboarding" [ref=e421]
+              - listitem [ref=e422]:
+                - link "Arctix Women's Insulated Snow Pants" [ref=e424] [cursor=pointer]:
+                  - /url: /Arctix-Womens-Insulated-Medium-Regular/dp/B002V2ZMEO/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Arctix Women's Insulated Snow Pants" [ref=e425]
+              - listitem [ref=e426]:
+                - link "Hanes Mens Joggers, EcoSmart Fleece Sweatpants for Men, Men's Lounge Pants, 30.5\"" [ref=e428] [cursor=pointer]:
+                  - /url: /Hanes-EcoSmart-Sweatpant-O8389-Charcoal/dp/B07HDLPVLH/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Hanes Mens Joggers, EcoSmart Fleece Sweatpants for Men, Men's Lounge Pants, 30.5\"" [ref=e429]
+              - listitem [ref=e430]:
+                - link "Carhartt Men's Waterproof Insulated Knit Cuff Glove" [ref=e432] [cursor=pointer]:
+                  - /url: /Carhartt-Waterproof-Insulated-Glove-Black/dp/B005I33OVG/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Carhartt Men's Waterproof Insulated Knit Cuff Glove" [ref=e433]
+              - listitem [ref=e434]:
+                - link "Gildan Men's Crew T-Shirts, Multipack, Style G1100" [ref=e436] [cursor=pointer]:
+                  - /url: /Gildan-Mens-T-Shirt-White-Large/dp/B077ZMKWVM/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Gildan Men's Crew T-Shirts, Multipack, Style G1100" [ref=e437]
+              - listitem [ref=e438]:
+                - link "CRZ YOGA Butterluxe Yoga Leggings 25\" - High Waisted Buttery Soft Womens Workout Lounge Pants" [ref=e440] [cursor=pointer]:
+                  - /url: /CRZ-YOGA-Butterluxe-Waisted-Legging/dp/B09P1GB319/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "CRZ YOGA Butterluxe Yoga Leggings 25\" - High Waisted Buttery Soft Womens Workout Lounge Pants" [ref=e441]
+              - listitem [ref=e442]:
+                - link "TRENDOUX Winter Gloves for Men Women - Upgraded Touch Screen Cold Weather Thermal Warm Knit Glove for Running Driving Hiking" [ref=e444] [cursor=pointer]:
+                  - /url: /TRENDOUX-Driving-Touchscreen-Texting-Smartphone/dp/B07JYMHWPP/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "TRENDOUX Winter Gloves for Men Women - Upgraded Touch Screen Cold Weather Thermal Warm Knit Glove for Running Driving Hiking" [ref=e445]
+              - listitem [ref=e446]:
+                - link "Yaktrax Walk Traction Cleats - 360-Degree Grip on Snow, Ice, & Multi-terrain Surfaces - Elastic Outer Band w/..." [ref=e448] [cursor=pointer]:
+                  - /url: /Yaktrax-Traction-Cleats-Walking-Medium/dp/B0094GO9DA/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Yaktrax Walk Traction Cleats - 360-Degree Grip on Snow, Ice, & Multi-terrain Surfaces - Elastic Outer Band w/..." [ref=e449]
+              - listitem [ref=e450]:
+                - link "Alvada Merino Wool Hiking Socks Thermal Warm Crew Winter Boot Sock For Men & Women 3 Pairs" [ref=e452] [cursor=pointer]:
+                  - /url: /AIvada-Merino-Hiking-Thermal-Winter/dp/B07F3FFTMK/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Alvada Merino Wool Hiking Socks Thermal Warm Crew Winter Boot Sock For Men & Women 3 Pairs" [ref=e453]
+              - listitem [ref=e454]:
+                - link "baleaf Winter Clothing Women Leggings Fleece Lined Tights Thermal Warm Thick Cold Weather Gear 1 Pockets" [ref=e456] [cursor=pointer]:
+                  - /url: /BALEAF-Leggings-Thermal-Waisted-Pocketed/dp/B07WYCL3D8/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "baleaf Winter Clothing Women Leggings Fleece Lined Tights Thermal Warm Thick Cold Weather Gear 1 Pockets" [ref=e457]
+              - listitem [ref=e458]:
+                - link "Crocs Unisex-Adult Classic Clogs" [ref=e460] [cursor=pointer]:
+                  - /url: /crocs-Unisex-Classic-Black-Women/dp/B0014BYHJE/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Crocs Unisex-Adult Classic Clogs" [ref=e461]
+              - listitem [ref=e462]:
+                - link "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable" [ref=e464] [cursor=pointer]:
+                  - /url: /Fruit-Loom-Eversoft-Fleece-Sweatpants/dp/B08YHLVJN3/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable" [ref=e465]
+              - listitem [ref=e466]:
+                - link "Amazon Essentials x Sofia Grainge Mommy and Me Long Sleeve Pajama Set" [ref=e468] [cursor=pointer]:
+                  - /url: /Amazon-Essentials-Long-Sleeve-Full-Length-Squirrel/dp/B0FFJR776W/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Amazon Essentials x Sofia Grainge Mommy and Me Long Sleeve Pajama Set" [ref=e469]
+              - listitem [ref=e470]:
+                - link "J.VER Men's Dress Shirts Solid Long Sleeve Stretch Wrinkle-Free Formal Shirt Business Casual Button Down Shirts" [ref=e472] [cursor=pointer]:
+                  - /url: /J-Ver-Shirts-Stretch-Wrinkle-Free-Regular/dp/B09JFV7HHY/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "J.VER Men's Dress Shirts Solid Long Sleeve Stretch Wrinkle-Free Formal Shirt Business Casual Button Down Shirts" [ref=e473]
+              - listitem [ref=e474]:
+                - link "Gildan unisex-adult Fleece Crewneck Sweatshirt, Style G18000, Multipack" [ref=e476] [cursor=pointer]:
+                  - /url: /Gildan-Heavy-Blend-Crewneck-Sweatshirt/dp/B01M1OM58J/?_encoding=UTF8&pd_rd_w=OhMpG&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_7141123011
+                  - img "Gildan unisex-adult Fleece Crewneck Sweatshirt, Style G18000, Multipack" [ref=e477]
+          - separator [ref=e478]
+          - generic [ref=e480]:
+            - heading "Have more fun with family" [level=2] [ref=e482]
+            - generic [ref=e483]:
+              - generic [ref=e484]:
+                - link "Outdoor Play Sets" [ref=e486] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=outdoor%20play%20toys&pd_rd_w=rCFZb&content-id=amzn1.sym.b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_p=b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Outdoor Play Sets" [ref=e488]
+                  - generic [ref=e490]: Outdoor Play Sets
+                - link "Learning Toys" [ref=e492] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=learning%20toys&pd_rd_w=rCFZb&content-id=amzn1.sym.b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_p=b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Learning Toys" [ref=e494]
+                  - generic [ref=e496]: Learning Toys
+              - generic [ref=e497]:
+                - link "Action Figures" [ref=e499] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=action%20figures&pd_rd_w=rCFZb&content-id=amzn1.sym.b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_p=b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Action Figures" [ref=e501]
+                  - generic [ref=e503]: Action Figures
+                - link "Pretend Play Toys" [ref=e505] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=Pretend%20Play%20Toys&pd_rd_w=rCFZb&content-id=amzn1.sym.b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_p=b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Pretend Play Toys" [ref=e507]
+                  - generic [ref=e509]: Pretend Play Toys
+            - link "Have more fun with family - See more" [ref=e511] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=toys%20and%20games&pd_rd_w=rCFZb&content-id=amzn1.sym.b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_p=b378ed84-9ce7-4534-ab5a-a5a362ea6b4e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e512]:
+                - generic [ref=e513]: See more
+                - generic [ref=e514]: See more
+          - generic [ref=e516]:
+            - heading "Gear up to get fit" [level=2] [ref=e518]
+            - generic [ref=e519]:
+              - generic [ref=e520]:
+                - link "Clothing" [ref=e522] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=fitness%20clothing&pd_rd_w=s1dQA&content-id=amzn1.sym.3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_p=3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Clothing" [ref=e524]
+                  - generic [ref=e526]: Clothing
+                - link "Trackers" [ref=e528] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=fitness%20trackers&pd_rd_w=s1dQA&content-id=amzn1.sym.3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_p=3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Trackers" [ref=e530]
+                  - generic [ref=e532]: Trackers
+              - generic [ref=e533]:
+                - link "Equipment" [ref=e535] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=fitness%20equipment&pd_rd_w=s1dQA&content-id=amzn1.sym.3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_p=3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Equipment" [ref=e537]
+                  - generic [ref=e539]: Equipment
+                - link "Deals" [ref=e541] [cursor=pointer]:
+                  - /url: /gp/goldbox/?ie=UTF8&discounts-widget=%2522%257B%255C%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%257B%255C%2522departments%255C%2522%253A%255B%255C%25223375301%252F3407731%255C%2522%255D%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&pd_rd_w=s1dQA&content-id=amzn1.sym.3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_p=3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Deals" [ref=e543]
+                  - generic [ref=e545]: Deals
+            - link "Gear up to get fit - Discover more" [ref=e547] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=fitness%20gear&pd_rd_w=s1dQA&content-id=amzn1.sym.3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_p=3fdbc1ee-e2a3-48ef-a93a-bce40e980706&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e548]:
+                - generic [ref=e549]: Discover more
+                - generic [ref=e550]: Discover more
+          - generic [ref=e552]:
+            - heading "Gaming merchandise" [level=2] [ref=e554]
+            - generic [ref=e555]:
+              - generic [ref=e556]:
+                - link "Apparel" [ref=e558] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=gaming%20apparel&ref=nb_sb_noss&pd_rd_w=bRAU0&content-id=amzn1.sym.09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_p=09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Apparel" [ref=e560]
+                  - generic [ref=e562]: Apparel
+                - link "Hats" [ref=e564] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=gaming%20hats&ref=nb_sb_noss_2&pd_rd_w=bRAU0&content-id=amzn1.sym.09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_p=09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Hats" [ref=e566]
+                  - generic [ref=e568]: Hats
+              - generic [ref=e569]:
+                - link "Action figures" [ref=e571] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=gaming%20action%20figures&i=toys-and-games-intl-ship&ref=nb_sb_noss_2&pd_rd_w=bRAU0&content-id=amzn1.sym.09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_p=09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Action figures" [ref=e573]
+                  - generic [ref=e575]: Action figures
+                - link "Mugs" [ref=e577] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=gaming%20mugs&i=kitchen-intl-ship&ref=nb_sb_noss&pd_rd_w=bRAU0&content-id=amzn1.sym.09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_p=09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Mugs" [ref=e579]
+                  - generic [ref=e581]: Mugs
+            - link "Gaming merchandise - See more" [ref=e583] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&node=23508887011&pd_rd_w=bRAU0&content-id=amzn1.sym.09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_p=09483392-9ac6-434a-a3d7-39d83662f54a&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e584]:
+                - generic [ref=e585]: See more
+                - generic [ref=e586]: See more
+          - separator [ref=e587]
+          - generic [ref=e589]:
+            - heading "Wireless Tech" [level=2] [ref=e591]
+            - generic [ref=e592]:
+              - generic [ref=e593]:
+                - link "Smartphones" [ref=e595] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=smartphones&pd_rd_w=O12zX&content-id=amzn1.sym.69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_p=69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Smartphones" [ref=e597]
+                  - generic [ref=e599]: Smartphones
+                - link "Watches" [ref=e601] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=smart%20watches&pd_rd_w=O12zX&content-id=amzn1.sym.69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_p=69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Watches" [ref=e603]
+                  - generic [ref=e605]: Watches
+              - generic [ref=e606]:
+                - link "Headphones" [ref=e608] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=headphones&pd_rd_w=O12zX&content-id=amzn1.sym.69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_p=69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Headphones" [ref=e610]
+                  - generic [ref=e612]: Headphones
+                - link "Tablets" [ref=e614] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=tablets&pd_rd_w=O12zX&content-id=amzn1.sym.69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_p=69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Tablets" [ref=e616]
+                  - generic [ref=e618]: Tablets
+            - link "Wireless Tech - Discover more" [ref=e620] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=electronics&pd_rd_w=O12zX&content-id=amzn1.sym.69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_p=69a935ef-cee6-41d5-aefa-c36bfc7821bc&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e621]:
+                - generic [ref=e622]: Discover more
+                - generic [ref=e623]: Discover more
+          - generic [ref=e626]:
+            - heading "Popular items this season" [level=2] [ref=e628]
+            - list [ref=e631]:
+              - listitem [ref=e632]:
+                - link "Timex Men's Expedition Scout 40mm Watch" [ref=e634] [cursor=pointer]:
+                  - /url: /Timex-TW4B15500-Expedition-Scout-Slip-Thru/dp/B07FFBHM7F/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Timex Men's Expedition Scout 40mm Watch" [ref=e635]
+              - listitem [ref=e636]:
+                - link "Nizoral Anti-Dandruff Shampoo with 1% Ketoconazole, Fresh Scent, 7 Fl Oz" [ref=e638] [cursor=pointer]:
+                  - /url: /Nizoral-Anti-Dandruff-Shampoo-Ketoconazole-Dandruff/dp/B00AINMFAC/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Nizoral Anti-Dandruff Shampoo with 1% Ketoconazole, Fresh Scent, 7 Fl Oz" [ref=e639]
+              - listitem [ref=e640]:
+                - link "CeraVe Anti Aging Retinol Serum For Face, Encapsulated Retinol With Hyaluronic Acid, Niacinamide & Ceramides, Smooths..." [ref=e642] [cursor=pointer]:
+                  - /url: /CeraVe-Retinol-Smoothing-Brightening-Fragrance/dp/B07XJ7XWLW/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "CeraVe Anti Aging Retinol Serum For Face, Encapsulated Retinol With Hyaluronic Acid, Niacinamide & Ceramides, Smooths..." [ref=e643]
+              - listitem [ref=e644]:
+                - link "The International Research Olympiad's Official Textbook" [ref=e646] [cursor=pointer]:
+                  - /url: /International-Research-Olympiads-Official-Textbook/dp/B0DP5GVHRV/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "The International Research Olympiad's Official Textbook" [ref=e647]
+              - listitem [ref=e648]:
+                - link "ISC2 CISSP Certified Information Systems Security Professional Official Study Guide & Practice Tests Bundle (Sybex Study..." [ref=e650] [cursor=pointer]:
+                  - /url: /Certified-Information-Security-Professional-Official/dp/1394258410/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "ISC2 CISSP Certified Information Systems Security Professional Official Study Guide & Practice Tests Bundle (Sybex Study..." [ref=e651]
+              - listitem [ref=e652]:
+                - link "Invicta Men's Pro Diver Collection Coin-Edge Automatic Watch" [ref=e654] [cursor=pointer]:
+                  - /url: /Invicta-17044-Display-Japanese-Automatic/dp/B00HVQNBL6/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Invicta Men's Pro Diver Collection Coin-Edge Automatic Watch" [ref=e655]
+              - listitem [ref=e656]:
+                - link "The Northman - Collector's Edition 4K Ultra HD + Blu-ray + Digital [4K UHD]" [ref=e658] [cursor=pointer]:
+                  - /url: /Northman-Collectors-Ultra-Blu-ray-Digital/dp/B09YLMZNYB/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "The Northman - Collector's Edition 4K Ultra HD + Blu-ray + Digital [4K UHD]" [ref=e659]
+              - listitem [ref=e660]:
+                - link "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) – Seventh Edition and The Standard for Project..." [ref=e662] [cursor=pointer]:
+                  - /url: /Guide-Project-Management-Knowledge-PMBOK%C2%AE/dp/1628256648/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "A Guide to the Project Management Body of Knowledge (PMBOK® Guide) – Seventh Edition and The Standard for Project..." [ref=e663]
+              - listitem [ref=e664]:
+                - 'link "Core Confidence: Own Your Talent • Face Your Fear • Create Your Future" [ref=e666] [cursor=pointer]':
+                  - /url: /Core-Confidence-Talent-Create-Future/dp/0648355136/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - 'img "Core Confidence: Own Your Talent • Face Your Fear • Create Your Future" [ref=e667]'
+              - listitem [ref=e668]:
+                - 'link "Cracking the Coding Interview: 189 Programming Questions and Solutions" [ref=e670] [cursor=pointer]':
+                  - /url: /Cracking-Coding-Interview-Programming-Questions/dp/0984782850/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - 'img "Cracking the Coding Interview: 189 Programming Questions and Solutions" [ref=e671]'
+              - listitem [ref=e672]:
+                - link "Boogie Nights 4K Ultra HD + Digital" [ref=e674] [cursor=pointer]:
+                  - /url: /Boogie-Nights-Ultra-Digital-UHD/dp/B0FTZZ6B4B/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Boogie Nights 4K Ultra HD + Digital" [ref=e675]
+              - listitem [ref=e676]:
+                - link "DB Electrical 430-22162 Tilt Trim Motor 150HP Replacement for Yamaha F150JA 2013-2015, F150JB 2016-2018, F150LA..." [ref=e678] [cursor=pointer]:
+                  - /url: /Electrical-430-22162-Replacement-63P-43880-01-00-63P-43880-10-00/dp/B0186CI73K/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "DB Electrical 430-22162 Tilt Trim Motor 150HP Replacement for Yamaha F150JA 2013-2015, F150JB 2016-2018, F150LA..." [ref=e679]
+              - listitem [ref=e680]:
+                - link "Ninja NC301 CREAMi Ice Cream Maker, for Gelato, Mix-ins, Milkshakes, Sorbet, Smoothie Bowls & More, 7 One-Touch..." [ref=e682] [cursor=pointer]:
+                  - /url: /Ninja-NC301-placeholder-Cream-Maker/dp/B08QXB9BH5/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Ninja NC301 CREAMi Ice Cream Maker, for Gelato, Mix-ins, Milkshakes, Sorbet, Smoothie Bowls & More, 7 One-Touch..." [ref=e683]
+              - listitem [ref=e684]:
+                - link "Timex Womens Watch Peanuts Weekender Casual Ladies Wristwatch - Featuring Snoopy and Woodstock in a Floral Motif,..." [ref=e686] [cursor=pointer]:
+                  - /url: /Timex-Womens-Peanuts-Weekender-Wristwatch/dp/B09RYCMWLY/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Timex Womens Watch Peanuts Weekender Casual Ladies Wristwatch - Featuring Snoopy and Woodstock in a Floral Motif,..." [ref=e687]
+              - listitem [ref=e688]:
+                - 'link "The Anthropocene Reviewed: Essays on a Human-Centered Planet" [ref=e690] [cursor=pointer]':
+                  - /url: /Anthropocene-Reviewed-Essays-Human-Centered-Planet/dp/0525555242/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - 'img "The Anthropocene Reviewed: Essays on a Human-Centered Planet" [ref=e691]'
+              - listitem [ref=e692]:
+                - link "Motorola Moto G Power 5G | 2024 | Unlocked | Made for US 8/128GB | 50MP Camera | Midnight Blue" [ref=e694] [cursor=pointer]:
+                  - /url: /Power-Unlocked-128GB-Camera-Midnight/dp/B0CT6BQV81/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "Motorola Moto G Power 5G | 2024 | Unlocked | Made for US 8/128GB | 50MP Camera | Midnight Blue" [ref=e695]
+              - listitem [ref=e696]:
+                - link "STANLEY Quencher ProTour Flip Straw Tumbler with Leakproof Lid | Built-In Straw & Handle | Cupholder Compatible for..." [ref=e698] [cursor=pointer]:
+                  - /url: /Leakproof-Cupholder-Compatible-Insulated-Stainless/dp/B0DCDGYCPS/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - img "STANLEY Quencher ProTour Flip Straw Tumbler with Leakproof Lid | Built-In Straw & Handle | Cupholder Compatible for..." [ref=e699]
+              - listitem [ref=e700]:
+                - 'link "Data-Driven Fluid Mechanics: Combining First Principles and Machine Learning" [ref=e702] [cursor=pointer]':
+                  - /url: /Data-Driven-Fluid-Mechanics-Combining-Principles/dp/1108842143/?_encoding=UTF8&pd_rd_w=9948V&content-id=amzn1.sym.e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_p=e85ee24d-ce5e-479d-bdb3-28d6161095d7&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_exports-popular-this-season-with-similar-asins
+                  - 'img "Data-Driven Fluid Mechanics: Combining First Principles and Machine Learning" [ref=e703]'
+          - separator [ref=e704]
+          - generic [ref=e707]:
+            - heading "Top picks for India" [level=2] [ref=e709]
+            - list [ref=e712]:
+              - listitem [ref=e713]:
+                - link "Casio MDV106 Series | Unisex Analog Watch | 200M WR | Stainless Steel Case | Resin Band | 2 Hand Analog (HR, Min, SEC) |..." [ref=e715] [cursor=pointer]:
+                  - /url: /Casio-MDV106-1AV-Analog-Watch-Black/dp/B009KYJAJY/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Casio MDV106 Series | Unisex Analog Watch | 200M WR | Stainless Steel Case | Resin Band | 2 Hand Analog (HR, Min, SEC) |..." [ref=e716]
+              - listitem [ref=e717]:
+                - link "Coway Airmega AP-1512HHS App-Enabled Smart Technology, Compatible with Amazon Alexa True HEPA Air Purifier, Black/Bronze" [ref=e719] [cursor=pointer]:
+                  - /url: /Coway-Airmega-AP-1512HHS-AP-1519P-Purifier/dp/B07TVL3F3D/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Coway Airmega AP-1512HHS App-Enabled Smart Technology, Compatible with Amazon Alexa True HEPA Air Purifier, Black/Bronze" [ref=e720]
+              - listitem [ref=e721]:
+                - link "Aveeno Kids Coily Hair Leave-In Conditioner, Toddler Leave-In Conditioner for Sensitive Scalps Gently Detangles &..." [ref=e723] [cursor=pointer]:
+                  - /url: /Aveeno-Conditioner-Sensitive-Moisturizes-Hypoallergenic/dp/B0DKG46XPB/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Aveeno Kids Coily Hair Leave-In Conditioner, Toddler Leave-In Conditioner for Sensitive Scalps Gently Detangles &..." [ref=e724]
+              - listitem [ref=e725]:
+                - link "ECOVACS DEEBOT T50 PRO Omni Robot Vacuum and Mop, 3.19” Ultra-Slim, 15,000Pa Suction, ZeroTangle 2.0, TruEdge Edge..." [ref=e727] [cursor=pointer]:
+                  - /url: /ECOVACS-T50-PRO-Ultra-Slim-Self-Emptying/dp/B0DSB92P1N/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "ECOVACS DEEBOT T50 PRO Omni Robot Vacuum and Mop, 3.19” Ultra-Slim, 15,000Pa Suction, ZeroTangle 2.0, TruEdge Edge..." [ref=e728]
+              - listitem [ref=e729]:
+                - link "LEVOIT Air Purifiers for Home Large Room Up to 1875 Ft² with Washable Pre-Filter, AHAM VERIFIDE, Air Quality Monitor,..." [ref=e731] [cursor=pointer]:
+                  - /url: /LEVOIT-Purifiers-Washable-Filters-Quality/dp/B0BGPF71Q6/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "LEVOIT Air Purifiers for Home Large Room Up to 1875 Ft² with Washable Pre-Filter, AHAM VERIFIDE, Air Quality Monitor,..." [ref=e732]
+              - listitem [ref=e733]:
+                - link "LEVOIT LV600S Smart Warm and Cool Mist Humidifiers for Home Bedroom Large Room, (6L) 753ft² Coverage, Quickly & Evenly..." [ref=e735] [cursor=pointer]:
+                  - /url: /LEVOIT-Humidifiers-Essential-Customized-Humidity/dp/B095KGXPW5/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "LEVOIT LV600S Smart Warm and Cool Mist Humidifiers for Home Bedroom Large Room, (6L) 753ft² Coverage, Quickly & Evenly..." [ref=e736]
+              - listitem [ref=e737]:
+                - link "Zinus Rumi 14in King Metal Bed Frame, Quick Assembly SmartBase® Mattress Foundation, Heavy Duty Sturdy Steel with No Box..." [ref=e739] [cursor=pointer]:
+                  - /url: /Zinus-SmartBase%C2%AE-Mattress-Foundation-Packaging/dp/B0CSYSRWW9/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Zinus Rumi 14in King Metal Bed Frame, Quick Assembly SmartBase® Mattress Foundation, Heavy Duty Sturdy Steel with No Box..." [ref=e740]
+              - listitem [ref=e741]:
+                - link "eos Shea Better Body Lotion Vanilla Cashmere, 24-Hour Moisture Skin Care, Lightweight & Non-Greasy, Natural Shea, Vegan,..." [ref=e743] [cursor=pointer]:
+                  - /url: /eos-Cashmere-Moisture-Lightweight-Non-Greasy/dp/B08KT2Z93D/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "eos Shea Better Body Lotion Vanilla Cashmere, 24-Hour Moisture Skin Care, Lightweight & Non-Greasy, Natural Shea, Vegan,..." [ref=e744]
+              - listitem [ref=e745]:
+                - link "Cuisinart 77-11G Stainless Steel 11-Piece Set Chef's-Classic-Stainless-Cookware-Collection" [ref=e747] [cursor=pointer]:
+                  - /url: /Cuisinart-77-11G-Stainless-11-Piece-Cookware/dp/B005H05SXM/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Cuisinart 77-11G Stainless Steel 11-Piece Set Chef's-Classic-Stainless-Cookware-Collection" [ref=e748]
+              - listitem [ref=e749]:
+                - link "Ninja | Air Fryer | 4-in-1 Pro Air Fry, Roast, Reheat, Dehydrate | 5QT Capacity fits up to 4lbs of French Fries | 400F..." [ref=e751] [cursor=pointer]:
+                  - /url: /Ninja-Capacity-Dehydrate-Technology-AF141/dp/B0CSZ7WBYW/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Ninja | Air Fryer | 4-in-1 Pro Air Fry, Roast, Reheat, Dehydrate | 5QT Capacity fits up to 4lbs of French Fries | 400F..." [ref=e752]
+              - listitem [ref=e753]:
+                - link "Rayovac High Energy AA Batteries (48 Pack), Alkaline Double AA Battery" [ref=e755] [cursor=pointer]:
+                  - /url: /Rayovac-Alkaline-Batteries-815-48PPTF-Recloseable/dp/B00XWP91KA/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Rayovac High Energy AA Batteries (48 Pack), Alkaline Double AA Battery" [ref=e756]
+              - listitem [ref=e757]:
+                - 'link "Razer Barracuda X Wireless Gaming & Mobile Headset (PC, PlayStation, Switch 2, Android, iOS): 2.4GHz Wireless +..." [ref=e759] [cursor=pointer]':
+                  - /url: /Razer-Barracuda-Wireless-Headset-Playstation/dp/B09XZZQK6Q/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - 'img "Razer Barracuda X Wireless Gaming & Mobile Headset (PC, PlayStation, Switch 2, Android, iOS): 2.4GHz Wireless +..." [ref=e760]'
+              - listitem [ref=e761]:
+                - link "BSN SYNTHA-6 Isolate Protein Powder, Strawberry Protein Powder with Whey Protein Isolate, Milk Protein Isolate, Flavor:..." [ref=e763] [cursor=pointer]:
+                  - /url: /BSN-SYNTHA-6-ISOLATE-Protein-Isolate/dp/B0094G464C/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "BSN SYNTHA-6 Isolate Protein Powder, Strawberry Protein Powder with Whey Protein Isolate, Milk Protein Isolate, Flavor:..." [ref=e764]
+              - listitem [ref=e765]:
+                - link "acer Nitro 27 Inch QHD 2560 x 1440 IPS Gaming Monitor | AMD FreeSync | Up to 180Hz Refresh | Up to 0.5ms | DCI-P3 95% |..." [ref=e767] [cursor=pointer]:
+                  - /url: /acer-Monitor-FreeSync-Refresh-N3bmiipx/dp/B0D8LH2VSP/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "acer Nitro 27 Inch QHD 2560 x 1440 IPS Gaming Monitor | AMD FreeSync | Up to 180Hz Refresh | Up to 0.5ms | DCI-P3 95% |..." [ref=e768]
+              - listitem [ref=e769]:
+                - link "Tempur-Pedic TEMPUR-Neck™ + Cooling Pillow, Standard - Medium Profile - 2-Pack" [ref=e771] [cursor=pointer]:
+                  - /url: /Tempur-Pedic-TEMPUR-NeckTM-Cooling-Pillow-Standard/dp/B0FKWWRCVW/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Tempur-Pedic TEMPUR-Neck™ + Cooling Pillow, Standard - Medium Profile - 2-Pack" [ref=e772]
+              - listitem [ref=e773]:
+                - link "LEVOIT Air Purifier for Home Bedroom Dorm Room, Smart WiFi Alexa Control, AHAM VERIFIDE, 3-in-1 Filter with HEPA Sleep..." [ref=e775] [cursor=pointer]:
+                  - /url: /LEVOIT-Purifier-Allergies-Core-200S/dp/B08FJ678YK/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "LEVOIT Air Purifier for Home Bedroom Dorm Room, Smart WiFi Alexa Control, AHAM VERIFIDE, 3-in-1 Filter with HEPA Sleep..." [ref=e776]
+              - listitem [ref=e777]:
+                - link "MuscleTech Platinum 8-Hour Protein Powder - 7 Premium Protein Sources with Whey & Casein Protein for Increased Lean..." [ref=e779] [cursor=pointer]:
+                  - /url: /MuscleTech-Protein-Release-Builder-Vanilla/dp/B00BEOHFWW/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "MuscleTech Platinum 8-Hour Protein Powder - 7 Premium Protein Sources with Whey & Casein Protein for Increased Lean..." [ref=e780]
+              - listitem [ref=e781]:
+                - link "Samsung 27\" Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor, 100Hz, Game Mode, Advanced Eye Comfort, HDMI..." [ref=e783] [cursor=pointer]:
+                  - /url: /SAMSUNG-Essential-Computer-Advanced-LS27D366GANXZA/dp/B0DB9Q5G3R/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Samsung 27\" Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor, 100Hz, Game Mode, Advanced Eye Comfort, HDMI..." [ref=e784]
+              - listitem [ref=e785]:
+                - link "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun..." [ref=e787] [cursor=pointer]:
+                  - /url: /Playground-AI-Powered-Transforms-Not-Machine-Specific/dp/B0D2JGYX3F/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun..." [ref=e788]
+              - listitem [ref=e789]:
+                - link "CeraVe Moisturizing Cream, Body and Face Moisturizer for Dry Skin, Body Cream with Hyaluronic Acid and Ceramides, Daily..." [ref=e791] [cursor=pointer]:
+                  - /url: /CeraVe-Moisturizing-Cream-Daily-Moisturizer/dp/B00TTD9BRC/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "CeraVe Moisturizing Cream, Body and Face Moisturizer for Dry Skin, Body Cream with Hyaluronic Acid and Ceramides, Daily..." [ref=e792]
+              - listitem [ref=e793]:
+                - link "Hot Wheels Toy Cars & Trucks, 50-Pack of 1:64 Scale Vehicles, Individually Packaged (Styles May Vary) (Amazon Exclusive)" [ref=e795] [cursor=pointer]:
+                  - /url: /Hot-Wheels-Basic-50-Pack-Packaging/dp/B003FW0YZG/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Hot Wheels Toy Cars & Trucks, 50-Pack of 1:64 Scale Vehicles, Individually Packaged (Styles May Vary) (Amazon Exclusive)" [ref=e796]
+              - listitem [ref=e797]:
+                - link "Hamilton Beach Panini Press Sandwich Maker & Electric Indoor Grill with Locking Lid, Opens Wide to Fit Any Thickness for..." [ref=e799] [cursor=pointer]:
+                  - /url: /Hamilton-Beach-25460A-Sandwich-Stainless/dp/B00IWOJRSM/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Hamilton Beach Panini Press Sandwich Maker & Electric Indoor Grill with Locking Lid, Opens Wide to Fit Any Thickness for..." [ref=e800]
+              - listitem [ref=e801]:
+                - link "Lasko CT14650 Small Portable 1500W Oscillating Electric Ceramic Space Heater with Manual Thermostat and Overheat Safety..." [ref=e803] [cursor=pointer]:
+                  - /url: /Lasko-CT16450-Oscillating-Thermostat-Protection/dp/B08KSJZW4T/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Lasko CT14650 Small Portable 1500W Oscillating Electric Ceramic Space Heater with Manual Thermostat and Overheat Safety..." [ref=e804]
+              - listitem [ref=e805]:
+                - link "Head & Shoulders Anti-Dandruff Shampoo and Conditioner, Smooth & Silky 2-in-1 Twin Pack, 1% Pyrithione Zinc, Shampoo for..." [ref=e807] [cursor=pointer]:
+                  - /url: /Head-Shoulders-Conditioner-Anti-Dandruff-Treatment/dp/B0C4Z761TX/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Head & Shoulders Anti-Dandruff Shampoo and Conditioner, Smooth & Silky 2-in-1 Twin Pack, 1% Pyrithione Zinc, Shampoo for..." [ref=e808]
+              - listitem [ref=e809]:
+                - link "Clearblue Advanced Digital Ovulation Test Kit, 32 Count" [ref=e811] [cursor=pointer]:
+                  - /url: /Clearblue-Advanced-Digital-Ovulation-Test/dp/B0DCW4GY3X/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Clearblue Advanced Digital Ovulation Test Kit, 32 Count" [ref=e812]
+              - listitem [ref=e813]:
+                - link "Razor A Kick Scooter for Kids - Lightweight, Foldable, Aluminum Frame, and Adjustable Handlebars" [ref=e815] [cursor=pointer]:
+                  - /url: /Razor-Kick-Scooter-Blue-FFP/dp/B01EN6LTAQ/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Razor A Kick Scooter for Kids - Lightweight, Foldable, Aluminum Frame, and Adjustable Handlebars" [ref=e816]
+              - listitem [ref=e817]:
+                - link "MegaWise Pro Titanium Reinforced 5-in-1 Immersion Hand Blender, Powerful Motor with 80% Sharper Blades, 12-Speed Corded..." [ref=e819] [cursor=pointer]:
+                  - /url: /MegaWise-Titanium-Reinforced-Immersion-Including/dp/B08F25FJLQ/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "MegaWise Pro Titanium Reinforced 5-in-1 Immersion Hand Blender, Powerful Motor with 80% Sharper Blades, 12-Speed Corded..." [ref=e820]
+              - listitem [ref=e821]:
+                - link "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable,..." [ref=e823] [cursor=pointer]:
+                  - /url: /Amazon-Basics-Microfiber-Absorbent-Non-Abrasive/dp/B009FUF6DM/?_encoding=UTF8&pd_rd_w=z8i6j&content-id=amzn1.sym.4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_p=4bba068a-9322-4692-abd5-0bbe652907a9&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_nta-top-picks
+                  - img "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable,..." [ref=e824]
+          - separator [ref=e825]
+          - generic [ref=e827]:
+            - heading "Level up your beauty routine" [level=2] [ref=e829]
+            - generic [ref=e830]:
+              - generic [ref=e831]:
+                - link "Makeup" [ref=e833] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=makeup&pd_rd_w=3nc4v&content-id=amzn1.sym.cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_p=cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Makeup" [ref=e835]
+                  - generic [ref=e837]: Makeup
+                - link "Brushes" [ref=e839] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=makeup%20brushes&pd_rd_w=3nc4v&content-id=amzn1.sym.cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_p=cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Brushes" [ref=e841]
+                  - generic [ref=e843]: Brushes
+              - generic [ref=e844]:
+                - link "Sponges" [ref=e846] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=makeup%20sponge&pd_rd_w=3nc4v&content-id=amzn1.sym.cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_p=cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Sponges" [ref=e848]
+                  - generic [ref=e850]: Sponges
+                - link "Mirrors" [ref=e852] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=makeup%20mirror&pd_rd_w=3nc4v&content-id=amzn1.sym.cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_p=cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Mirrors" [ref=e854]
+                  - generic [ref=e856]: Mirrors
+            - link "Level up your beauty routine - See more" [ref=e858] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=beauty%20and%20personal%20care&pd_rd_w=3nc4v&content-id=amzn1.sym.cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_p=cfffd636-af52-48ff-a5dc-4f273c40ec67&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e859]:
+                - generic [ref=e860]: See more
+                - generic [ref=e861]: See more
+          - generic [ref=e863]:
+            - heading "Deals on top categories" [level=2] [ref=e865]
+            - generic [ref=e866]:
+              - generic [ref=e867]:
+                - link "Books" [ref=e869] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=good%20books&pd_rd_w=exz6e&content-id=amzn1.sym.8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_p=8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Books" [ref=e871]
+                  - generic [ref=e873]: Books
+                - link "Fashion" [ref=e875] [cursor=pointer]:
+                  - /url: s/?_encoding=UTF8&k=fashion&pd_rd_w=exz6e&content-id=amzn1.sym.8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_p=8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Fashion" [ref=e877]
+                  - generic [ref=e879]: Fashion
+              - generic [ref=e880]:
+                - link "PC" [ref=e882] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=PCs&pd_rd_w=exz6e&content-id=amzn1.sym.8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_p=8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "PC" [ref=e884]
+                  - generic [ref=e886]: PC
+                - link "Beauty" [ref=e888] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=beauty&pd_rd_w=exz6e&content-id=amzn1.sym.8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_p=8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Beauty" [ref=e890]
+                  - generic [ref=e892]: Beauty
+            - link "Deals on top categories - Discover more" [ref=e894] [cursor=pointer]:
+              - /url: /gp/goldbox/?ie=UTF8&pd_rd_w=exz6e&content-id=amzn1.sym.8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_p=8a64fefa-e450-4bbe-83a4-970ea696b46d&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e895]:
+                - generic [ref=e896]: Discover more
+                - generic [ref=e897]: Discover more
+          - separator [ref=e898]
+          - generic [ref=e900]:
+            - heading "Level up your PC here" [level=2] [ref=e902]
+            - generic [ref=e903]:
+              - generic [ref=e904]:
+                - link "Laptops" [ref=e906] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=laptops&pd_rd_w=tXhUV&content-id=amzn1.sym.4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_p=4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Laptops" [ref=e908]
+                  - generic [ref=e910]: Laptops
+                - link "PCs" [ref=e912] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=PC%20computers&pd_rd_w=tXhUV&content-id=amzn1.sym.4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_p=4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "PCs" [ref=e914]
+                  - generic [ref=e916]: PCs
+              - generic [ref=e917]:
+                - link "Hard Drives" [ref=e919] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=hard%20drives&pd_rd_w=tXhUV&content-id=amzn1.sym.4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_p=4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Hard Drives" [ref=e921]
+                  - generic [ref=e923]: Hard Drives
+                - link "Monitors" [ref=e925] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=computer%20monitors&pd_rd_w=tXhUV&content-id=amzn1.sym.4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_p=4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Monitors" [ref=e927]
+                  - generic [ref=e929]: Monitors
+            - link "Level up your PC here - Discover more" [ref=e931] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=computers&pd_rd_w=tXhUV&content-id=amzn1.sym.4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_p=4d71698b-309b-46ab-ad93-6701581285d6&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e932]:
+                - generic [ref=e933]: Discover more
+                - generic [ref=e934]: Discover more
+          - generic [ref=e936]:
+            - heading "Most-loved watches" [level=2] [ref=e938]
+            - generic [ref=e939]:
+              - generic [ref=e940]:
+                - link "Women" [ref=e942] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=women%20watch&pd_rd_w=wnpN8&content-id=amzn1.sym.db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_p=db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Women" [ref=e944]
+                  - generic [ref=e946]: Women
+                - link "Men" [ref=e948] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=men%20watches&pd_rd_w=wnpN8&content-id=amzn1.sym.db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_p=db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Men" [ref=e950]
+                  - generic [ref=e952]: Men
+              - generic [ref=e953]:
+                - link "Girls" [ref=e955] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=girls%20watches&pd_rd_w=wnpN8&content-id=amzn1.sym.db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_p=db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Girls" [ref=e957]
+                  - generic [ref=e959]: Girls
+                - link "Boys" [ref=e961] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=Boys%20watches&pd_rd_w=wnpN8&content-id=amzn1.sym.db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_p=db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Boys" [ref=e963]
+                  - generic [ref=e965]: Boys
+            - link "Most-loved watches - Discover more" [ref=e967] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=watches&pd_rd_w=wnpN8&content-id=amzn1.sym.db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_p=db94be39-53f1-4c79-89b2-88aa81be709e&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e968]:
+                - generic [ref=e969]: Discover more
+                - generic [ref=e970]: Discover more
+          - generic [ref=e973]:
+            - heading "Best Sellers in Books" [level=2] [ref=e975]
+            - list [ref=e978]:
+              - listitem [ref=e979]:
+                - 'link "The Let Them Theory: A Life-Changing Tool That Millions of People Can''t Stop Talking About" [ref=e981] [cursor=pointer]':
+                  - /url: /Let-Them-Theory-Life-Changing-Millions/dp/1401971369/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "The Let Them Theory: A Life-Changing Tool That Millions of People Can''t Stop Talking About" [ref=e982]'
+              - listitem [ref=e983]:
+                - link "Pardon My Book" [ref=e985] [cursor=pointer]:
+                  - /url: /Pardon-My-Book-Big-Cat/dp/0063510804/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "Pardon My Book" [ref=e986]
+              - listitem [ref=e987]:
+                - 'link "Theo of Golden: A Novel" [ref=e989] [cursor=pointer]':
+                  - /url: /Theo-Golden-Novel-Allen-Levi/dp/1668236516/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Theo of Golden: A Novel" [ref=e990]'
+              - listitem [ref=e991]:
+                - 'link "Little Blue Truck''s Valentine: A Heartwarming Farm Adventure Featuring a Large Gatefold―Perfect for Valentine''s Day Fun" [ref=e993] [cursor=pointer]':
+                  - /url: /Little-Trucks-Valentine-Alice-Schertle/dp/0358272440/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Little Blue Truck''s Valentine: A Heartwarming Farm Adventure Featuring a Large Gatefold―Perfect for Valentine''s Day Fun" [ref=e994]'
+              - listitem [ref=e995]:
+                - link "Llama Llama I Love You" [ref=e997] [cursor=pointer]:
+                  - /url: /Llama-I-Love-You/dp/045146981X/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "Llama Llama I Love You" [ref=e998]
+              - listitem [ref=e999]:
+                - link "Dear Debbie" [ref=e1001] [cursor=pointer]:
+                  - /url: /Dear-Debbie-Freida-McFadden/dp/1464249628/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "Dear Debbie" [ref=e1002]
+              - listitem [ref=e1003]:
+                - 'link "The Correspondent: A Novel" [ref=e1005] [cursor=pointer]':
+                  - /url: /Correspondent-Novel-Virginia-Evans/dp/0593798430/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "The Correspondent: A Novel" [ref=e1006]'
+              - listitem [ref=e1007]:
+                - 'link "Rage and the Republic: The Unfinished Story of the American Revolution" [ref=e1009] [cursor=pointer]':
+                  - /url: /Rage-Republic-Unfinished-American-Revolution/dp/1668205025/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Rage and the Republic: The Unfinished Story of the American Revolution" [ref=e1010]'
+              - listitem [ref=e1011]:
+                - link "The Housemaid" [ref=e1013] [cursor=pointer]:
+                  - /url: /Housemaid-Freida-McFadden/dp/1538742578/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "The Housemaid" [ref=e1014]
+              - listitem [ref=e1015]:
+                - 'link "How to Catch a Loveosaurus: A Valentine''s Day Adventure" [ref=e1017] [cursor=pointer]':
+                  - /url: /How-Catch-Loveosaurus-Alice-Walstead/dp/1728268788/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "How to Catch a Loveosaurus: A Valentine''s Day Adventure" [ref=e1018]'
+              - listitem [ref=e1019]:
+                - link "I Love You to the Moon and Back" [ref=e1021] [cursor=pointer]:
+                  - /url: /I-Love-You-Moon-Back/dp/1589255518/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "I Love You to the Moon and Back" [ref=e1022]
+              - listitem [ref=e1023]:
+                - link "The Housemaid's Secret" [ref=e1025] [cursor=pointer]:
+                  - /url: /Housemaids-Secret-Freida-McFadden/dp/0349132615/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "The Housemaid's Secret" [ref=e1026]
+              - listitem [ref=e1027]:
+                - link "I Wrote a Book About You — A fun, fill-in-the-blank book." [ref=e1029] [cursor=pointer]:
+                  - /url: /I-Wrote-Book-About-You/dp/1943200106/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "I Wrote a Book About You — A fun, fill-in-the-blank book." [ref=e1030]
+              - listitem [ref=e1031]:
+                - 'link "Heated Rivalry: Now Streaming on Crave and HBO Max (Game Changers, 2)" [ref=e1033] [cursor=pointer]':
+                  - /url: /Heated-Rivalry-Game-Changers-2/dp/1335534636/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Heated Rivalry: Now Streaming on Crave and HBO Max (Game Changers, 2)" [ref=e1034]'
+              - listitem [ref=e1035]:
+                - 'link "Grumpy Monkey Valentine Gross-Out: Includes Valentine Stickers" [ref=e1037] [cursor=pointer]':
+                  - /url: /Grumpy-Monkey-Valentine-Gross-Out-Suzanne/dp/0593486927/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Grumpy Monkey Valentine Gross-Out: Includes Valentine Stickers" [ref=e1038]'
+              - listitem [ref=e1039]:
+                - link "The Last Letter" [ref=e1041] [cursor=pointer]:
+                  - /url: /Last-Letter-Rebecca-Yarros/dp/1640635335/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "The Last Letter" [ref=e1042]
+              - listitem [ref=e1043]:
+                - 'link "For the Fans! (KPop Demon Hunters): Official Storybook (Little Golden Book)" [ref=e1045] [cursor=pointer]':
+                  - /url: /Fans-KPop-Demon-Hunters-Storybook/dp/B0FYFMRBJB/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "For the Fans! (KPop Demon Hunters): Official Storybook (Little Golden Book)" [ref=e1046]'
+              - listitem [ref=e1047]:
+                - 'link "I Love You Like No Otter: A Funny and Sweet Valentine''s Day Board Book for Babies and Toddlers (Punderland)" [ref=e1049] [cursor=pointer]':
+                  - /url: /Love-You-Like-No-Otter/dp/1728213746/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "I Love You Like No Otter: A Funny and Sweet Valentine''s Day Board Book for Babies and Toddlers (Punderland)" [ref=e1050]'
+              - listitem [ref=e1051]:
+                - 'link "Harvey The Heart Had Too Many Farts: A Rhyming Read Aloud Story Book For Kids And Adults About Farting and Friendship, A..." [ref=e1053] [cursor=pointer]':
+                  - /url: /Harvey-Heart-Had-Many-Farts/dp/B08NYQ49HH/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Harvey The Heart Had Too Many Farts: A Rhyming Read Aloud Story Book For Kids And Adults About Farting and Friendship, A..." [ref=e1054]'
+              - listitem [ref=e1055]:
+                - 'link "Project Hail Mary: A Novel" [ref=e1057] [cursor=pointer]':
+                  - /url: /Project-Hail-Mary-Andy-Weir/dp/0593135229/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Project Hail Mary: A Novel" [ref=e1058]'
+              - listitem [ref=e1059]:
+                - 'link "What Can I Say?: A Kid''s Guide to Super-Useful Social Skills to Help You Get Along and Express Yourself; Speak Up, Speak..." [ref=e1061] [cursor=pointer]':
+                  - /url: /What-Can-Say-Super-Useful-Yourself/dp/1635864348/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "What Can I Say?: A Kid''s Guide to Super-Useful Social Skills to Help You Get Along and Express Yourself; Speak Up, Speak..." [ref=e1062]'
+              - listitem [ref=e1063]:
+                - 'link "Valentine''s Hidden Pictures Puzzles to Highlight: Valentines Book for Kids 6 and Up (Highlights Hidden Pictures Puzzles..." [ref=e1065] [cursor=pointer]':
+                  - /url: /Valentines-Pictures%C2%AE-Highlight-Highlights-Activity/dp/168437653X/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "Valentine''s Hidden Pictures Puzzles to Highlight: Valentines Book for Kids 6 and Up (Highlights Hidden Pictures Puzzles..." [ref=e1066]'
+              - listitem [ref=e1067]:
+                - link "Wuthering Heights (Penguin Classics)" [ref=e1069] [cursor=pointer]:
+                  - /url: /Wuthering-Heights-Penguin-Classics-Bront%C3%AB/dp/0141439556/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "Wuthering Heights (Penguin Classics)" [ref=e1070]
+              - listitem [ref=e1071]:
+                - 'link "The Widow: A Novel" [ref=e1073] [cursor=pointer]':
+                  - /url: /Widow-Novel-John-Grisham/dp/0385548982/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "The Widow: A Novel" [ref=e1074]'
+              - listitem [ref=e1075]:
+                - 'link "What I Love About You: 30 Things I Love About You and the Reasons Why I Love You Fill-in-the-Blank Gift Book...." [ref=e1077] [cursor=pointer]':
+                  - /url: /What-Love-About-Fill-Blank/dp/1952568404/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - 'img "What I Love About You: 30 Things I Love About You and the Reasons Why I Love You Fill-in-the-Blank Gift Book...." [ref=e1078]'
+              - listitem [ref=e1079]:
+                - link "The Very Hungry Caterpillar" [ref=e1081] [cursor=pointer]:
+                  - /url: /Very-Hungry-Caterpillar-Eric-Carle/dp/0399226907/?_encoding=UTF8&pd_rd_w=ddgEZ&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_283155
+                  - img "The Very Hungry Caterpillar" [ref=e1082]
+          - separator [ref=e1083]
+          - generic [ref=e1086]:
+            - heading "Best Sellers in Beauty & Personal Care" [level=2] [ref=e1088]
+            - list [ref=e1091]:
+              - listitem [ref=e1092]:
+                - link "medicube Toner Pads Zero Pore Pad 2.0 | Dual-Textured Facial Pad for Exfoliation and Pore Care with 4.5% AHA Lactic..." [ref=e1094] [cursor=pointer]:
+                  - /url: /Medicube-Zero-Pore-Pads-Dual-Textured/dp/B09V7Z4TJG/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "medicube Toner Pads Zero Pore Pad 2.0 | Dual-Textured Facial Pad for Exfoliation and Pore Care with 4.5% AHA Lactic..." [ref=e1095]
+              - listitem [ref=e1096]:
+                - 'link "Mighty Patch Original Patch from Hero Cosmetics - #1 Hydrocolloid Acne Pimple Patches for Face, Shrinking Zits &..." [ref=e1098] [cursor=pointer]':
+                  - /url: /Mighty-Patch-Hydrocolloid-Absorbing-count/dp/B074PVTPBW/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - 'img "Mighty Patch Original Patch from Hero Cosmetics - #1 Hydrocolloid Acne Pimple Patches for Face, Shrinking Zits &..." [ref=e1099]'
+              - listitem [ref=e1100]:
+                - link "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted,..." [ref=e1102] [cursor=pointer]:
+                  - /url: /Clean-Skin-Club-Disposable-Sensitive/dp/B07PBXXNCY/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted,..." [ref=e1103]
+              - listitem [ref=e1104]:
+                - link "Amazon Basics Hypoallergenic 100% Cotton Rounds for Makeup Removal and Skincare, 100 Count, 1 Pack" [ref=e1106] [cursor=pointer]:
+                  - /url: /Amazon-Basics-Cotton-Rounds-Count/dp/B09542G9ZN/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Amazon Basics Hypoallergenic 100% Cotton Rounds for Makeup Removal and Skincare, 100 Count, 1 Pack" [ref=e1107]
+              - listitem [ref=e1108]:
+                - link "Maybelline Lash Sensational Sky High Washable Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Multiplying,..." [ref=e1110] [cursor=pointer]:
+                  - /url: /Maybelline-Volumizing-Buildable-Lengthening-Multiplying/dp/B08H3JPH74/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Maybelline Lash Sensational Sky High Washable Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Multiplying,..." [ref=e1111]
+              - listitem [ref=e1112]:
+                - link "Neutrogena Makeup Remover Wipes Micellar Alcohol-Free Face Towelettes Remove Waterproof Mascara & Oil, Compostable 100%..." [ref=e1114] [cursor=pointer]:
+                  - /url: /Neutrogena-Cleansing-Towelettes-Waterproof-Alcohol-Free/dp/B00U2VQZDS/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Neutrogena Makeup Remover Wipes Micellar Alcohol-Free Face Towelettes Remove Waterproof Mascara & Oil, Compostable 100%..." [ref=e1115]
+              - listitem [ref=e1116]:
+                - link "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness..." [ref=e1118] [cursor=pointer]:
+                  - /url: /Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness..." [ref=e1119]
+              - listitem [ref=e1120]:
+                - link "CeraVe Moisturizing Cream, Body and Face Moisturizer for Dry Skin, Body Cream with Hyaluronic Acid and Ceramides, Daily..." [ref=e1122] [cursor=pointer]:
+                  - /url: /CeraVe-Moisturizing-Cream-Daily-Moisturizer/dp/B00TTD9BRC/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "CeraVe Moisturizing Cream, Body and Face Moisturizer for Dry Skin, Body Cream with Hyaluronic Acid and Ceramides, Daily..." [ref=e1123]
+              - listitem [ref=e1124]:
+                - link "Dr.Melaxin Peel Shot Glow Black Rice Peeling Ampoule 80ml, Dead Skin Gentle Exfoliating Ampoule with Rice Water Extract,..." [ref=e1126] [cursor=pointer]:
+                  - /url: /Dr-Melaxin-Peeling-Ampoule-Exfoliating-Blackheads/dp/B0DJPB7H94/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Dr.Melaxin Peel Shot Glow Black Rice Peeling Ampoule 80ml, Dead Skin Gentle Exfoliating Ampoule with Rice Water Extract,..." [ref=e1127]
+              - listitem [ref=e1128]:
+                - link "essence | Lash Princess False Lash Effect Mascara | Volumizing & Lengthening | Cruelty Free & Paraben Free" [ref=e1130] [cursor=pointer]:
+                  - /url: /essence-Princess-Effect-Mascara-Cruelty/dp/B00T0C9XRK/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "essence | Lash Princess False Lash Effect Mascara | Volumizing & Lengthening | Cruelty Free & Paraben Free" [ref=e1131]
+              - listitem [ref=e1132]:
+                - link "eos Cashmere Body Wash – Vanilla Cashmere, Moisturizing Body Wash, Creamy Gel Formula, with Shea Butter, Glycerin,..." [ref=e1134] [cursor=pointer]:
+                  - /url: /eos-Moisturizing-Nourishing-Phthalate-Sensitive/dp/B0DPHQRLJC/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "eos Cashmere Body Wash – Vanilla Cashmere, Moisturizing Body Wash, Creamy Gel Formula, with Shea Butter, Glycerin,..." [ref=e1135]
+              - listitem [ref=e1136]:
+                - link "La Roche-Posay Toleriane Double Repair Face Moisturizer, Daily Moisturizer Face Cream with Ceramide & Niacinamide for..." [ref=e1138] [cursor=pointer]:
+                  - /url: /Roche-Posay-Toleriane-Double-Repair-Moisturizer/dp/B01N9SPQHQ/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "La Roche-Posay Toleriane Double Repair Face Moisturizer, Daily Moisturizer Face Cream with Ceramide & Niacinamide for..." [ref=e1139]
+              - listitem [ref=e1140]:
+                - link "Amazon Basics Gentle & Mild Clear Liquid Hand Soap Refill, Triclosan-free, 50 Fluid Ounces, 1-Pack (Previously Solimo)" [ref=e1142] [cursor=pointer]:
+                  - /url: /Amazon-Basics-Gentle-Liquid-Triclosan-free/dp/B09HHDHXWX/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Amazon Basics Gentle & Mild Clear Liquid Hand Soap Refill, Triclosan-free, 50 Fluid Ounces, 1-Pack (Previously Solimo)" [ref=e1143]
+              - listitem [ref=e1144]:
+                - link "Vanicream Daily Facial Moisturizer With Ceramides and Hyaluronic Acid - Formulated Without Common Irritants for Those..." [ref=e1146] [cursor=pointer]:
+                  - /url: /Vanicream-Moisturizer-Hyaluronic-pH-Balanced-Dermatologist/dp/B08BW46XXK/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Vanicream Daily Facial Moisturizer With Ceramides and Hyaluronic Acid - Formulated Without Common Irritants for Those..." [ref=e1147]
+              - listitem [ref=e1148]:
+                - link "Native Deodorant Contains Naturally Derived Ingredients, 72 Hour Odor Control | Deodorant for Women and Men, Aluminum..." [ref=e1150] [cursor=pointer]:
+                  - /url: /Native-Deodorant-without-Aluminum-Parabens/dp/B07GB3NVN1/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Native Deodorant Contains Naturally Derived Ingredients, 72 Hour Odor Control | Deodorant for Women and Men, Aluminum..." [ref=e1151]
+              - listitem [ref=e1152]:
+                - link "Anti-Aging Face Moisturizer with Retinol, Collagen & Hyaluronic Acid - Made in USA - Moisturizer Face Cream for Women &..." [ref=e1154] [cursor=pointer]:
+                  - /url: /Face-Moisturizer-Collagen-Cream-Moisturizing/dp/B0BBSP2JNQ/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Anti-Aging Face Moisturizer with Retinol, Collagen & Hyaluronic Acid - Made in USA - Moisturizer Face Cream for Women &..." [ref=e1155]
+              - listitem [ref=e1156]:
+                - link "medicube PDRN Pink Peptide Serum with Salmon DNA | Pink Glow Serum with Peptides & Niacinamide for Hydration &..." [ref=e1158] [cursor=pointer]:
+                  - /url: /medicube-Niacinamide-Hydrating-Moisturizing-Skincare/dp/B0DBF65JYY/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "medicube PDRN Pink Peptide Serum with Salmon DNA | Pink Glow Serum with Peptides & Niacinamide for Hydration &..." [ref=e1159]
+              - listitem [ref=e1160]:
+                - link "medicube Jelly Cream with Collagen, Niacinamide | Freeze-Dried Hydrolyzed Collagen for Skin Barrier Hydration & 24H Glow..." [ref=e1162] [cursor=pointer]:
+                  - /url: /Medicube-Collagen-Niacinamide-Freeze-Dried-Hydrolyzed/dp/B0CM2PPNMW/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "medicube Jelly Cream with Collagen, Niacinamide | Freeze-Dried Hydrolyzed Collagen for Skin Barrier Hydration & 24H Glow..." [ref=e1163]
+              - listitem [ref=e1164]:
+                - link "Kitsch Dermaplane Razor for Women Face – Face Razors for Women & Men, Eyebrow Trimmer & Face Shaver – Exfoliating Facial..." [ref=e1166] [cursor=pointer]:
+                  - /url: /Kitsch-Dermaplaning-Tool-Eyebrow-Dermaplane/dp/B08V3JGB1F/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "Kitsch Dermaplane Razor for Women Face – Face Razors for Women & Men, Eyebrow Trimmer & Face Shaver – Exfoliating Facial..." [ref=e1167]
+              - listitem [ref=e1168]:
+                - link "CeraVe Hydrating Facial Cleanser, Moisturizing Face Wash For Dry Skin, Hyaluronic Acid + Ceramides + Glycerin, Hydrating..." [ref=e1170] [cursor=pointer]:
+                  - /url: /CeraVe-Hydrating-Facial-Cleanser-Fragrance/dp/B01MSSDEPK/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "CeraVe Hydrating Facial Cleanser, Moisturizing Face Wash For Dry Skin, Hyaluronic Acid + Ceramides + Glycerin, Hydrating..." [ref=e1171]
+              - listitem [ref=e1172]:
+                - link "O'Keeffe's Working Hands Hand Cream for Extreme Dryness - 3 oz Travel Size Tube (1 Pack) - Repairing Skincare for..." [ref=e1174] [cursor=pointer]:
+                  - /url: /OKeeffes-Working-Hands-Cream-ounce/dp/B011KMZ2WW/?_encoding=UTF8&pd_rd_w=lRJcr&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_3760911
+                  - img "O'Keeffe's Working Hands Hand Cream for Extreme Dryness - 3 oz Travel Size Tube (1 Pack) - Repairing Skincare for..." [ref=e1175]
+          - separator [ref=e1176]
+          - generic [ref=e1178]:
+            - heading "Score the top PCs & Accessories" [level=2] [ref=e1180]
+            - generic [ref=e1181]:
+              - generic [ref=e1182]:
+                - link "Desktops" [ref=e1184] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=desktop%20computers&pd_rd_w=2A6EN&content-id=amzn1.sym.1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_p=1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Desktops" [ref=e1186]
+                  - generic [ref=e1188]: Desktops
+                - link "Laptops" [ref=e1190] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=laptops&pd_rd_w=2A6EN&content-id=amzn1.sym.1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_p=1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Laptops" [ref=e1192]
+                  - generic [ref=e1194]: Laptops
+              - generic [ref=e1195]:
+                - link "Hard Drives" [ref=e1197] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=external%20hard%20drives&pd_rd_w=2A6EN&content-id=amzn1.sym.1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_p=1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Hard Drives" [ref=e1199]
+                  - generic [ref=e1201]: Hard Drives
+                - link "Pc Accessories" [ref=e1203] [cursor=pointer]:
+                  - /url: /s/?_encoding=UTF8&k=computer%20accessories&pd_rd_w=2A6EN&content-id=amzn1.sym.1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_p=1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+                  - img "Pc Accessories" [ref=e1205]
+                  - generic [ref=e1207]: PC Accessories
+            - link "Score the top PCs & Accessories - See more" [ref=e1209] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&k=computers%20and%20accessories&pd_rd_w=2A6EN&content-id=amzn1.sym.1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_p=1d3b8f55-c47a-4b7f-a127-3409d1ca6dd1&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_unk
+              - generic [ref=e1210]:
+                - generic [ref=e1211]: See more
+                - generic [ref=e1212]: See more
+          - separator [ref=e1213]
+          - generic [ref=e1216]:
+            - heading "Best Sellers in Kitchen & Dining" [level=2] [ref=e1218]
+            - list [ref=e1221]:
+              - listitem [ref=e1222]:
+                - link "Nespresso Capsules Vertuo, Variety Pack, Medium and Dark Roast Coffee, 30 Count Coffee Pods, Brews 7.8 oz." [ref=e1224] [cursor=pointer]:
+                  - /url: /Nespresso-Vertuoline-Seller-Assortment-Count/dp/B01N05APQY/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Nespresso Capsules Vertuo, Variety Pack, Medium and Dark Roast Coffee, 30 Count Coffee Pods, Brews 7.8 oz." [ref=e1225]
+              - listitem [ref=e1226]:
+                - link "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls = 12 Regular Rolls (108 Sheets Per Roll)" [ref=e1228] [cursor=pointer]:
+                  - /url: /Scott-Towels-Choose-Sheet-Regular/dp/B0DF8RSVJK/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls = 12 Regular Rolls (108 Sheets Per Roll)" [ref=e1229]
+              - listitem [ref=e1230]:
+                - link "Sparkle Pick-A-Size Paper Towels, 6 Double Rolls (660 Sheets Total) - Strong 2-Ply Towels for Kitchen Cleanup and..." [ref=e1232] [cursor=pointer]:
+                  - /url: /Sparkle%C2%AE-Size%C2%AE-Towels-Double-Regular/dp/B09NW92T8Q/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Sparkle Pick-A-Size Paper Towels, 6 Double Rolls (660 Sheets Total) - Strong 2-Ply Towels for Kitchen Cleanup and..." [ref=e1233]
+              - listitem [ref=e1234]:
+                - link "Nespresso Capsules Vertuo, Double Espresso Chiaro, Medium Roast Espresso Coffee, 30-Count Coffee Pods, Brews 2.7oz." [ref=e1236] [cursor=pointer]:
+                  - /url: /Nespresso-VertuoLine-Double-Espresso-Chiaro/dp/B07M8P8F73/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Nespresso Capsules Vertuo, Double Espresso Chiaro, Medium Roast Espresso Coffee, 30-Count Coffee Pods, Brews 2.7oz." [ref=e1237]
+              - listitem [ref=e1238]:
+                - link "Twinings English Breakfast Black Tea Individually Wrapped Bags, 100 Count (Pack of 1), Smooth, Flavourful, and Robust,..." [ref=e1240] [cursor=pointer]:
+                  - /url: /Twinings-Pure-Black-English-Breakfast/dp/B001GM60LE/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Twinings English Breakfast Black Tea Individually Wrapped Bags, 100 Count (Pack of 1), Smooth, Flavourful, and Robust,..." [ref=e1241]
+              - listitem [ref=e1242]:
+                - link "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls, Strong, Absorbent, and Durable with 3 Sheet..." [ref=e1244] [cursor=pointer]:
+                  - /url: /Brawny-Square-Regular-Absorbent-Durable/dp/B0DFHMZ922/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls, Strong, Absorbent, and Durable with 3 Sheet..." [ref=e1245]
+              - listitem [ref=e1246]:
+                - link "Nespresso Capsules Vertuo, Barista Flavored Pack, Medium Roast Coffee, 30 Count Coffee Pods, Brews 7.77 fl. oz." [ref=e1248] [cursor=pointer]:
+                  - /url: /Nespresso-Capsules-Vertuo-Barista-Flavored/dp/B0BZJVFFNM/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Nespresso Capsules Vertuo, Barista Flavored Pack, Medium Roast Coffee, 30 Count Coffee Pods, Brews 7.77 fl. oz." [ref=e1249]
+              - listitem [ref=e1250]:
+                - link "Bounty Paper Napkins, White, 200 Count, Packaging may vary" [ref=e1252] [cursor=pointer]:
+                  - /url: /Bounty-Paper-Napkins-200-Count/dp/B000VCFB0G/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Bounty Paper Napkins, White, 200 Count, Packaging may vary" [ref=e1253]
+              - listitem [ref=e1254]:
+                - link "MedPride Powder-Free Nitrile Exam Gloves, Iris Blue, Medium, Box/100" [ref=e1256] [cursor=pointer]:
+                  - /url: /MedPride-Powder-Free-Nitrile-Gloves-Medium/dp/B00GS8W3T4/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "MedPride Powder-Free Nitrile Exam Gloves, Iris Blue, Medium, Box/100" [ref=e1257]
+              - listitem [ref=e1258]:
+                - link "The Original Donut Shop Regular Keurig Single-Serve K-Cup Pods, Medium Roast Coffee, 72 Count" [ref=e1260] [cursor=pointer]:
+                  - /url: /Original-Donut-Shop-Single-Serve-Regular/dp/B00I08JAYG/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "The Original Donut Shop Regular Keurig Single-Serve K-Cup Pods, Medium Roast Coffee, 72 Count" [ref=e1261]
+              - listitem [ref=e1262]:
+                - link "Dixie Medium Paper Plates, 8.5 Inch, 90 Count, 2X Stronger, Microwave-Safe, Soak-Proof, Cut Resistant, Disposable Plates..." [ref=e1264] [cursor=pointer]:
+                  - /url: /Dixie-Plates-Printed-Disposable-Packaging/dp/B0748J34WZ/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Dixie Medium Paper Plates, 8.5 Inch, 90 Count, 2X Stronger, Microwave-Safe, Soak-Proof, Cut Resistant, Disposable Plates..." [ref=e1265]
+              - listitem [ref=e1266]:
+                - link "Dixie Ultra, Large Paper Plates, 10 Inch, 43 Count (Pack of 4), 3X Stronger*, Heavy Duty, Microwave-Safe, Soak-Proof,..." [ref=e1268] [cursor=pointer]:
+                  - /url: /Dixie-Stronger-Microwave-Safe-Soak-Proof-Resistant/dp/B099BWGZBP/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Dixie Ultra, Large Paper Plates, 10 Inch, 43 Count (Pack of 4), 3X Stronger*, Heavy Duty, Microwave-Safe, Soak-Proof,..." [ref=e1269]
+              - listitem [ref=e1270]:
+                - link "Peet's Coffee, Dark Roast Keurig K-Cup Pods, 100% Arabica Coffee - Major Dickason's Blend 75 Count (1 Box of 75 Pods)" [ref=e1272] [cursor=pointer]:
+                  - /url: /Peets-Coffee-Dickasons-Complex-Layered/dp/B01N2KFHRS/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Peet's Coffee, Dark Roast Keurig K-Cup Pods, 100% Arabica Coffee - Major Dickason's Blend 75 Count (1 Box of 75 Pods)" [ref=e1273]
+              - listitem [ref=e1274]:
+                - link "Zulay Kitchen Powerful Milk Frother Wand With 2 Duracell Batteries - Ultra Fast Handheld Drink Mixer - Electric Whisk..." [ref=e1276] [cursor=pointer]:
+                  - /url: /Zulay-Original-Milk-Frother-Handheld/dp/B09D8T11YS/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Zulay Kitchen Powerful Milk Frother Wand With 2 Duracell Batteries - Ultra Fast Handheld Drink Mixer - Electric Whisk..." [ref=e1277]
+              - listitem [ref=e1278]:
+                - link "Viva Signature Cloth Paper Towels, 12 Triple Rolls, 129 Sheets per Roll" [ref=e1280] [cursor=pointer]:
+                  - /url: /Viva-Signature-Towels-Triple-Sheets/dp/B0DK7TKZPC/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Viva Signature Cloth Paper Towels, 12 Triple Rolls, 129 Sheets per Roll" [ref=e1281]
+              - listitem [ref=e1282]:
+                - link "Dixie Large Paper Plates, 10 Inch, 150 Count, 2X Stronger*, Microwave-Safe, Soak-Proof, Cut Resistant, Disposable Plates..." [ref=e1284] [cursor=pointer]:
+                  - /url: /Dixie-Microwave-Safe-Soak-Proof-Resistant-Breakfast/dp/B074PY4Y8Y/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Dixie Large Paper Plates, 10 Inch, 150 Count, 2X Stronger*, Microwave-Safe, Soak-Proof, Cut Resistant, Disposable Plates..." [ref=e1285]
+              - listitem [ref=e1286]:
+                - link "STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel..." [ref=e1288] [cursor=pointer]:
+                  - /url: /Flowstate-3-Position-Compatible-Insulated-Stainless/dp/B0DR9MZ563/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel..." [ref=e1289]
+              - listitem [ref=e1290]:
+                - link "Owala FreeSip Sway Insulated Stainless Steel Water Bottle with Two-Way Spout, Built-In Straw and Bucket Handle, Made for..." [ref=e1292] [cursor=pointer]:
+                  - /url: /Owala-FreeSip-Insulated-Stainless-Two-Way/dp/B0FK124QCT/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Owala FreeSip Sway Insulated Stainless Steel Water Bottle with Two-Way Spout, Built-In Straw and Bucket Handle, Made for..." [ref=e1293]
+              - listitem [ref=e1294]:
+                - link "Sparkle Pick-A-Size Paper Towels, Spirited Print Design, 6 Double Rolls (660 Sheets Total) - Strong 2-Ply Towels for..." [ref=e1296] [cursor=pointer]:
+                  - /url: /Sparkle-Towels-Spirited-Regular-Absorbent/dp/B09NW83XJ2/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Sparkle Pick-A-Size Paper Towels, Spirited Print Design, 6 Double Rolls (660 Sheets Total) - Strong 2-Ply Towels for..." [ref=e1297]
+              - listitem [ref=e1298]:
+                - link "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA..." [ref=e1300] [cursor=pointer]:
+                  - /url: /Owala-SmoothSip-Insulated-Stainless-Reusable/dp/B0DF472VMZ/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA..." [ref=e1301]
+              - listitem [ref=e1302]:
+                - link "0.5 Sec Instant Read Meat Thermometer Digital with ±0.5℉ Precision, Food Thermometer for Cooking Kitchen Gadgets, Oven..." [ref=e1304] [cursor=pointer]:
+                  - /url: /Thermometer-Precision-Essentials-Accessories-Birthday/dp/B0F5X4FM3Q/?_encoding=UTF8&pd_rd_w=tqD5u&content-id=amzn1.sym.9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_p=9929d3ab-edb7-4ef5-a232-26d90f828fa5&pf_rd_r=D3YZZKE8VJABGMTE5RZJ&pd_rd_wg=weZfk&pd_rd_r=efe71b60-8b1b-4756-87a3-451146ed303e&ref_=pd_hp_d_btf_crs_zg_bs_284507
+                  - img "0.5 Sec Instant Read Meat Thermometer Digital with ±0.5℉ Precision, Food Thermometer for Cooking Kitchen Gadgets, Oven..." [ref=e1305]
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=e1306]:
+      - button "Back to top" [ref=e1307] [cursor=pointer]:
+        - generic [ref=e1308]: Back to top
+      - generic [ref=e1309]:
+        - generic [ref=e1310]:
+          - heading "Get to Know Us" [level=6] [ref=e1311]
+          - list [ref=e1312]:
+            - listitem [ref=e1313]:
+              - link "Careers" [ref=e1314] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=e1315]:
+              - link "Blog" [ref=e1316] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=e1317]:
+              - link "About Amazon" [ref=e1318] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=e1319]:
+              - link "Investor Relations" [ref=e1320] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=e1321]:
+              - link "Amazon Devices" [ref=e1322] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=e1323]:
+              - link "Amazon Science" [ref=e1324] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=e1326]:
+          - heading "Make Money with Us" [level=6] [ref=e1327]
+          - list [ref=e1328]:
+            - listitem [ref=e1329]:
+              - link "Sell products on Amazon" [ref=e1330] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=e1331]:
+              - link "Sell on Amazon Business" [ref=e1332] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=e1333]:
+              - link "Sell apps on Amazon" [ref=e1334] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=e1335]:
+              - link "Become an Affiliate" [ref=e1336] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=e1337]:
+              - link "Advertise Your Products" [ref=e1338] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=e1339]:
+              - link "Self-Publish with Us" [ref=e1340] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=e1341]:
+              - link "Host an Amazon Hub" [ref=e1342] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=e1343]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=e1344] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=e1346]:
+          - heading "Amazon Payment Products" [level=6] [ref=e1347]
+          - list [ref=e1348]:
+            - listitem [ref=e1349]:
+              - link "Amazon Business Card" [ref=e1350] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=e1351]:
+              - link "Shop with Points" [ref=e1352] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=e1353]:
+              - link "Reload Your Balance" [ref=e1354] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=e1355]:
+              - link "Amazon Currency Converter" [ref=e1356] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=e1358]:
+          - heading "Let Us Help You" [level=6] [ref=e1359]
+          - list [ref=e1360]:
+            - listitem [ref=e1361]:
+              - link "Amazon and COVID-19" [ref=e1362] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+            - listitem [ref=e1363]:
+              - link "Your Account" [ref=e1364] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=e1365]:
+              - link "Your Orders" [ref=e1366] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=e1367]:
+              - link "Shipping Rates & Policies" [ref=e1368] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=e1369]:
+              - link "Returns & Replacements" [ref=e1370] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=e1371]:
+              - link "Manage Your Content and Devices" [ref=e1372] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=e1373]:
+              - link "Help" [ref=e1374] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=e1376]:
+        - link "Amazon US Home" [ref=e1379] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=e1382]:
+          - generic [ref=e1383]:
+            - link "Choose a language for shopping. Current selection is English." [ref=e1384] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=e1386]: English
+            - button "Expand to Change Language or Country" [ref=e1387] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=e1388] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2F
+            - generic [ref=e1389]: ₹
+            - generic [ref=e1390]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=e1391] [cursor=pointer]:
+            - generic [ref=e1393]: United States
+      - navigation "More on Amazon" [ref=e1394]:
+        - generic "More on Amazon" [ref=e1395]:
+          - list [ref=e1396]:
+            - listitem [ref=e1397]:
+              - link "Amazon Music Stream millions of songs" [ref=e1398] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=e1399]
+                - generic [ref=e1400]:
+                  - text: Stream millions
+                  - text: of songs
+            - listitem [ref=e1401]
+            - listitem [ref=e1402]:
+              - link "Amazon Ads Reach customers wherever they spend their time" [ref=e1403] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=e1404]
+                - generic [ref=e1405]:
+                  - text: Reach customers
+                  - text: wherever they
+                  - text: spend their time
+            - listitem [ref=e1406]
+            - listitem [ref=e1407]:
+              - link "6pm Score deals on fashion brands" [ref=e1408] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=e1409]
+                - generic [ref=e1410]:
+                  - text: Score deals
+                  - text: on fashion brands
+            - listitem [ref=e1411]
+            - listitem [ref=e1412]:
+              - link "AbeBooks Books, art & collectibles" [ref=e1413] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=e1414]
+                - generic [ref=e1415]:
+                  - text: Books, art
+                  - text: "& collectibles"
+            - listitem [ref=e1416]
+            - listitem [ref=e1417]:
+              - link "ACX Audiobook Publishing Made Easy" [ref=e1418] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=e1419]
+                - generic [ref=e1420]:
+                  - text: Audiobook Publishing
+                  - text: Made Easy
+            - listitem [ref=e1421]
+            - listitem [ref=e1422]:
+              - link "Sell on Amazon Start a Selling Account" [ref=e1423] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=e1424]
+                - generic [ref=e1425]: Start a Selling Account
+            - listitem [ref=e1426]
+            - listitem [ref=e1427]:
+              - link "Veeqo Shipping Software Inventory Management" [ref=e1428] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=e1429]
+                - generic [ref=e1430]:
+                  - text: Shipping Software
+                  - text: Inventory Management
+          - list [ref=e1431]:
+            - listitem [ref=e1432]:
+              - link "Amazon Business Everything For Your Business" [ref=e1433] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=e1434]
+                - generic [ref=e1435]:
+                  - text: Everything For
+                  - text: Your Business
+            - listitem [ref=e1436]
+            - listitem [ref=e1437]:
+              - link "AmazonGlobal Ship Orders Internationally" [ref=e1438] [cursor=pointer]:
+                - /url: /gp/browse.html?node=230659011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=e1439]
+                - generic [ref=e1440]:
+                  - text: Ship Orders
+                  - text: Internationally
+            - listitem [ref=e1441]
+            - listitem [ref=e1442]:
+              - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e1443] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=e1444]
+                - generic [ref=e1445]:
+                  - text: Scalable Cloud
+                  - text: Computing Services
+            - listitem [ref=e1446]
+            - listitem [ref=e1447]:
+              - link "Audible Listen to Books & Original Audio Performances" [ref=e1448] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=e1449]
+                - generic [ref=e1450]:
+                  - text: Listen to Books & Original
+                  - text: Audio Performances
+            - listitem [ref=e1451]
+            - listitem [ref=e1452]:
+              - link "Box Office Mojo Find Movie Box Office Data" [ref=e1453] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=e1454]
+                - generic [ref=e1455]:
+                  - text: Find Movie
+                  - text: Box Office Data
+            - listitem [ref=e1456]
+            - listitem [ref=e1457]:
+              - link "Goodreads Book reviews & recommendations" [ref=e1458] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=e1459]
+                - generic [ref=e1460]:
+                  - text: Book reviews
+                  - text: "& recommendations"
+            - listitem [ref=e1461]
+            - listitem [ref=e1462]:
+              - link "IMDb Movies, TV & Celebrities" [ref=e1463] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=e1464]
+                - generic [ref=e1465]:
+                  - text: Movies, TV
+                  - text: "& Celebrities"
+          - list [ref=e1466]:
+            - listitem [ref=e1467]:
+              - link "IMDbPro Get Info Entertainment Professionals Need" [ref=e1468] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=e1469]
+                - generic [ref=e1470]:
+                  - text: Get Info Entertainment
+                  - text: Professionals Need
+            - listitem [ref=e1471]
+            - listitem [ref=e1472]:
+              - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=e1473] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=e1474]
+                - generic [ref=e1475]:
+                  - text: Indie Digital & Print Publishing
+                  - text: Made Easy
+            - listitem [ref=e1476]
+            - listitem [ref=e1477]:
+              - link "Prime Video Direct Video Distribution Made Easy" [ref=e1478] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=e1479]
+                - generic [ref=e1480]:
+                  - text: Video Distribution
+                  - text: Made Easy
+            - listitem [ref=e1481]
+            - listitem [ref=e1482]:
+              - link "Shopbop Designer Fashion Brands" [ref=e1483] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=e1484]
+                - generic [ref=e1485]:
+                  - text: Designer
+                  - text: Fashion Brands
+            - listitem [ref=e1486]
+            - listitem [ref=e1487]:
+              - link "Woot! Deals and Shenanigans" [ref=e1488] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=e1489]
+                - generic [ref=e1490]:
+                  - text: Deals and
+                  - text: Shenanigans
+            - listitem [ref=e1491]
+            - listitem [ref=e1492]:
+              - link "Zappos Shoes & Clothing" [ref=e1493] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=e1494]
+                - generic [ref=e1495]:
+                  - text: Shoes &
+                  - text: Clothing
+            - listitem [ref=e1496]
+            - listitem [ref=e1497]:
+              - link "Ring Smart Home Security Systems" [ref=e1498] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=e1499]
+                - generic [ref=e1500]:
+                  - text: Smart Home
+                  - text: Security Systems
+          - list [ref=e1501]:
+            - listitem [ref=e1502]
+            - listitem [ref=e1503]
+            - listitem [ref=e1504]:
+              - link "eero WiFi Stream 4K Video in Every Room" [ref=e1505] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=e1506]
+                - generic [ref=e1507]:
+                  - text: Stream 4K Video
+                  - text: in Every Room
+            - listitem [ref=e1508]
+            - listitem [ref=e1509]:
+              - link "Blink Smart Security for Every Home" [ref=e1510] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=e1511]
+                - generic [ref=e1512]:
+                  - text: Smart Security
+                  - text: for Every Home
+            - listitem [ref=e1513]
+            - listitem [ref=e1514]:
+              - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=e1515] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=e1516]
+                - generic [ref=e1517]:
+                  - text: Real-Time Crime
+                  - text: "& Safety Alerts"
+            - listitem [ref=e1518]
+            - listitem [ref=e1519]:
+              - link "Amazon Subscription Boxes Top subscription boxes – right to your door" [ref=e1520] [cursor=pointer]:
+                - /url: /gp/browse.html?node=14498690011&ref_=amzn_nav_ftr_swa
+                - heading "Amazon Subscription Boxes" [level=5] [ref=e1521]
+                - generic [ref=e1522]: Top subscription boxes – right to your door
+            - listitem [ref=e1523]
+            - listitem [ref=e1524]:
+              - link "PillPack Pharmacy Simplified" [ref=e1525] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=e1526]
+                - generic [ref=e1527]: Pharmacy Simplified
+            - listitem [ref=e1528]
+            - listitem [ref=e1529]
+      - generic [ref=e1530]:
+        - list [ref=e1531]:
+          - listitem [ref=e1532]:
+            - link "Conditions of Use" [ref=e1533] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=e1534]:
+            - link "Privacy Notice" [ref=e1535] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468496&ref_=footer_privacy
+          - listitem [ref=e1536]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=e1537] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=e1538]:
+            - link "Your Ads Privacy Choices" [ref=e1539] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=e1540]
+        - generic [ref=e1542]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=e1544]:
+      - iframe [ref=f1e2]:
+        - generic [active]:
+          - img [ref=f2e1]
+          - img [ref=f2e2]
+          - img [ref=f2e3]
+          - img [ref=f2e4]
+          - img [ref=f2e5]
+          - img [ref=f2e6]
+          - img [ref=f2e7]
+          - img [ref=f2e8]
+          - img [ref=f2e9]
+          - img [ref=f2e10]
+          - img [ref=f2e11]
+          - img [ref=f2e12]
+          - img [ref=f2e13]
+          - img [ref=f2e14]
+          - img [ref=f2e15]
+          - img [ref=f2e16]
+          - img [ref=f2e17]
+          - img [ref=f2e18]
+          - img [ref=f2e19]
+          - img [ref=f2e20]
+          - img [ref=f2e21]
+          - img [ref=f2e22]
+          - img [ref=f2e23]
+          - img [ref=f2e24]
+          - img [ref=f2e25]
+          - img [ref=f2e26]
+          - img [ref=f2e27]
+          - img [ref=f2e28]
+          - img [ref=f2e29]
+          - img [ref=f2e30]
+          - img [ref=f2e31]
+          - img [ref=f2e32]
+          - img [ref=f2e33]
+          - img [ref=f2e34]
+          - img [ref=f2e35]
+          - img [ref=f2e36]
+          - img [ref=f2e37]
+          - img [ref=f2e38]
+          - img [ref=f2e39]
+          - img [ref=f2e40]
+          - img [ref=f2e41]
+          - img [ref=f2e42]
+          - img [ref=f2e43]
+          - img [ref=f2e44]
+          - img [ref=f2e45]
+          - img [ref=f2e46]
+          - img [ref=f2e47]
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"
